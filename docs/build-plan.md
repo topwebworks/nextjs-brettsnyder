@@ -100,6 +100,8 @@ Follow [local search operations](local-search-operations.md) for the city/keywor
 
 Monitor indexing weekly and compare complete 28-day periods after recrawling, allowing for reporting delay. The November 26 through December 23 launch window is useful only with its indexing history recorded. Use the saved daily chart to compare the matching pre-release period and distinguish city/client intent from existing branded/hiring visibility. Google AI features and Bing citations are separate measurements. Keep the existing llms.txt as a generated site map; do not describe it or FAQ markup as a Google ranking or rich-result advantage.
 
+Keyword update approved on 2026-11-29: city titles read `{City} Web Design, SEO & Shopify`, matching the SEO, AEO, and GEO setup each page already describes. City descriptions add SEO, and Queen Creek now says "web designer and developer." Agency-comparison and full-service keywords stay on topwebworks.com; the portfolio keeps its hiring-first positioning and the resume's 15+ years.
+
 ## Prior Presentation Status
 
 Design Systems blog revision is awaiting Brett's visual approval. Keep the original hero. The illustrated Google Flow pipeline, accepted by Brett on 2026-11-18, shows Brand → Figma → Tokens → Components → Working components → Modular library. It matches the other inline images at a maximum 800 px width. The article uses actual campaign and site captures, the portfolio's shared React component and recordings of the original Master Blocks and production AOP tabs. White presentation boards and the reconstructed Shopify browser study are removed from this blog.
