@@ -75,9 +75,9 @@ Local service pages and MDX articles provide room for more specific questions. G
 
 The estimate form asks about the service, timing and project, with an option to upload photos. Nearby copy explains what happens next. I use a native TWW CRM embed, configured to fit AMW's presentation, rather than building a second form-processing system.
 
-Submissions enter the AMW Leads pipeline. Brad receives an email notification, and the lead receives confirmation and follow-up. Opted-in leads also receive SMS confirmation and follow-up through a dedicated business texting number. AMW keeps its existing voice line. Live chat gives visitors another way to start a conversation.
+Submissions enter the AMW Leads pipeline. Brad receives an email notification, and the lead receives confirmation and email follow-up. Live chat gives visitors another way to start a conversation.
 
-The email and SMS drip stops when the lead replies. Estimate requests stay in the follow-up, and the pipeline tracks progress through contact, estimate, follow-up and completion. Closed Won triggers a review request. Review completion is confirmed manually; the testimonials displayed on the website are curated separately.
+The email drip stops when the lead replies. Estimate requests stay in the follow-up, and the pipeline tracks progress through contact, estimate, follow-up and completion. Closed Won triggers a review request. Review completion is confirmed manually; the testimonials displayed on the website are curated separately.
 
 ![The public estimate form beside AMW's lead stages and a map of confirmation, follow-up and review-request automation](design-system-crm.webp)
 

@@ -204,6 +204,6 @@ export function cityFaqs(city: City): Faq[] {
     { q: content.question, a: [content.answer] },
     ...content.buyerFaqs,
     { q: 'What will I own, and when will my site launch?', a: ["Before I start, I'll put the details in writing: what I'm building, who owns it, which accounts you need, and what you'll be able to change afterward. I'll also confirm any ongoing support and costs for other tools with you. The launch date depends on the work, content, and approvals. I'll give you a timeline once I know what's involved."] },
-    { q: 'Can you take care of the site after launch?', a: ["Yes. Top Web Works offers ongoing hosting, maintenance, lead capture, and email follow-up through managed plans. Higher plans add text follow-up and other marketing work. The plan page covers what's included and any separate costs. If you need help with a particular design or development job, email me here."], links: [{ href: 'https://topwebworks.com/pricing', label: "See what's included in Top Web Works plans" }] },
+    { q: 'Can you take care of the site after launch?', a: ["Yes. Top Web Works offers ongoing hosting, maintenance, lead capture, and email follow-up through managed plans. Higher plans add review requests, social posts, and other marketing work. The plan page covers what's included and any separate costs. If you need help with a particular design or development job, email me here."], links: [{ href: 'https://topwebworks.com/pricing', label: "See what's included in Top Web Works plans" }] },
   ];
 }
