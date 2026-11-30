@@ -83,7 +83,7 @@ The email drip stops when the lead replies. Estimate requests stay in the follow
 
 ## Keep the Marketing Connected
 
-Alongside the site and lead system, I manage Google and Meta campaigns, Google Business Profile updates, local SEO, campaign landing pages, targeted blog posts, customer email and Facebook and Instagram content. Performance reports and strategy calls guide the ongoing work.
+Alongside the site and lead system, I manage Google and Meta campaigns, Google Business Profile updates, local SEO, campaign landing pages, targeted blog posts, customer email and Facebook and Instagram content. Monthly performance reports guide the ongoing work.
 
 I carry the campaign's service and message from the ad into the landing page, email and follow-up. Site delivery also covers hosting and maintenance, a thank-you page, source tracking, domain setup, on-page SEO and prelaunch speed checks.
 
