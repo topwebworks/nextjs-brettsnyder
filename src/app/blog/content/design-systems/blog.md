@@ -158,7 +158,7 @@ Ignite also needed custom product-detail and collection templates, navigation an
 
 ## Top Web Works: Choosing the Right Starting Point
 
-I now use [three systems at Top Web Works](/projects/topwebworks): customized Tailwind UI for the agency site, a service-site library and an informational-site library.
+I now use [three systems at Top Web Works](/projects/topwebworks): customized Tailwind UI for the studio site, a service-site library and an informational-site library.
 
 AMW Hardscape uses the service foundation. Its project photos, service details and estimate actions help a homeowner assess the work and ask for a quote. The fictional Northfield Health demo uses the informational foundation, with goal selection, explanations and a longer introduction to the people and process.
 

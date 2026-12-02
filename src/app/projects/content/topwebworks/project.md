@@ -1,6 +1,6 @@
 ---
 title: "Top Web Works"
-description: "Three design systems I use for agency and client sites, with reusable components, client themes, CRM, search setup and conversion tracking."
+description: "Three design systems I use for studio and client sites, with reusable components, client themes, CRM, search setup and conversion tracking."
 contentTitle: "Design Systems Behind the Site and the Service"
 achievementTitle: ""
 technologies:
@@ -31,7 +31,7 @@ media:
 
 ## The Brief
 
-At Top Web Works, I handle design and development together, including the identity, frontend and CRM setup. I use one design system for the agency site and two reusable libraries for client work.
+At Top Web Works, I handle design and development together, including the identity, frontend and CRM setup. I use one design system for the studio site and two reusable libraries for client work.
 
 ## The Rebrand
 
@@ -41,17 +41,17 @@ I designed the new logo lockup as part of the TWW rebrand. It pairs my symbol wi
 
 ## Three Design Systems
 
-- **Agency site:** customized Tailwind UI, with the agency's theme and Next.js components for marketing pages and articles.
+- **Studio site:** customized Tailwind UI, with the studio's theme and Next.js components for marketing pages and articles.
 - **Service-site library:** reusable sections and controls for client builds. [AMW Hardscape](/projects/amw-hardscape) is a finished site built from it.
 - **Informational-site library:** a separate Next.js starting point for a different audience and reading pace. The [fictional Northfield Health homepage](https://tww-prototype.vercel.app/) shows one way to use it.
 
 Client branding and content sit apart from the shared code. A new business gets its own theme, photographs, copy and page order.
 
-![The agency design system and two client libraries, with AMW and Health shown as examples](system-foundation.webp)
+![The studio design system and two client libraries, with AMW and Health shown as examples](system-foundation.webp)
 
 ## Tokens and Client Themes
 
-The agency theme uses Parkinsans for display type and Switzer for body text. Its spacing unit is 4 pixels. The homepage action has a 500 ms transition and lifts 2 pixels on hover.
+The studio theme uses Parkinsans for display type and Switzer for body text. Its spacing unit is 4 pixels. The homepage action has a 500 ms transition and lifts 2 pixels on hover.
 
 The service library defines shared CSS properties for type, container width, section spacing and motion. Its defaults include DM Sans, a 1350-pixel container, 120-pixel section spacing and a 270 ms transition. A separate brand layer sets colors, tints, overlays and corners. The demo uses a 50-pixel base radius; AMW uses a 4-pixel base and a 10-pixel detail panel.
 
@@ -63,7 +63,7 @@ Northfield's theme uses `--pine`, `--sage`, `--cream`, `--ink` and `--muted`, wi
 
 ## TWW Site Components
 
-The agency site shares navigation, headings, article cards, FAQs and the preview-request panel across its pages. An article card brings together an image, category, date, summary and link.
+The studio site shares navigation, headings, article cards, FAQs and the preview-request panel across its pages. An article card brings together an image, category, date, summary and link.
 
 FAQs use native `details` and `summary` elements. The mobile menu has collapsed and expanded states, a 48-pixel trigger and visible keyboard focus.
 
@@ -112,7 +112,7 @@ This recording shows the TWW FAQ, Health goal-card feedback and the jump to its 
 
 For a new client, I start with the service or informational library and configure the brand, content and sections. I send the owner a working homepage to review. The approved version becomes the starting point for the full site, where I finish the remaining pages, replace sample material and connect the CRM forms and chat.
 
-![How the agency system and client libraries are configured and assembled into sites](system-followup.webp)
+![How the studio system and client libraries are configured and assembled into sites](system-followup.webp)
 
 ## CRM, Search and Measurement
 
