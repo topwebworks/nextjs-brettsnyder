@@ -35,7 +35,7 @@ export default function CityPage({ city }: { city: City }) {
     '@context': 'https://schema.org',
     '@graph': [
       personSchema,
-      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: `${city.name} Web Design, SEO & Shopify | Brett Snyder`, description: content.description, about: { '@id': personSchema['@id'] }, mainEntity: { '@id': `${url}#service` } },
+      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: `${city.name} Web Design, SEO & Shopify | Brett Snyder`, description: content.description, primaryImageOfPage: personSchema.image, about: { '@id': personSchema['@id'] }, mainEntity: { '@id': `${url}#service` } },
       { '@type': 'Service', '@id': `${url}#service`, url, name: `Website design and Shopify development for ${city.name}`, description: content.introduction, serviceType: ['Small-business website design', 'Next.js and React website development', 'Shopify web design and Liquid development', 'Web design and design systems'], provider: { '@id': personSchema['@id'] }, areaServed: { '@type': 'City', name: city.name, containedInPlace: { '@type': 'State', name: 'Arizona' } } },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: personSchema.url }, { '@type': 'ListItem', position: 2, name: city.name, item: url }] },
       { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.q, acceptedAnswer: { '@type': 'Answer', text: faq.a.join(' ') } })) },
