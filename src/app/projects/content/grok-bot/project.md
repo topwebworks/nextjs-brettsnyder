@@ -14,7 +14,7 @@ category: "AI Automation"
 status: "Production"
 featured: false
 publishDate: "2026-10-11"
-updatedDate: "2026-11-17"
+updatedDate: "2026-12-09"
 links: {}
 
 keyAchievements: []
@@ -83,7 +83,7 @@ I had no reset notification to trigger recovery. Then I noticed that the compute
 - **QStash covers a bot that stays silent.** Director schedules a check for after the lease expires. QStash calls Director, which checks the task and wakes its bot when recovery is needed. This works even when no bot has returned to report a changed boot ID.
 - **Saved progress tells the bot where to resume.** The bot reconnects, gets its current instructions and a valid lease, and continues from the last checkpoint.
 
-Director checks that work has actually resumed. Failed restarts get a limited number of retries, with pauses between attempts. Saved progress remains available, and problems needing my attention are raised with a clear account of what happened in the chat interface.
+Director checks that work has actually resumed. Failed restarts get a limited number of retries, with pauses between attempts. Saved progress remains available. Director records unresolved problems and can notify me through configured alerts.
 
 ![Boot ID and QStash recovery signals lead to current instructions, a new session lease and a resumed run with its latest checkpoint](director-recovery.webp)
 
