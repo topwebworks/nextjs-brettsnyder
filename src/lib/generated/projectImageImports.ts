@@ -25,6 +25,11 @@ import brightpathopsScreenshot1 from '@/app/projects/content/brightpath-ops/inte
 import brightpathopsScreenshot2 from '@/app/projects/content/brightpath-ops/interface-inbox.webp';
 import brightpathopsScreenshot3 from '@/app/projects/content/brightpath-ops/interface-responsive.webp';
 import brightpathopsScreenshot4 from '@/app/projects/content/brightpath-ops/interface-warroom.webp';
+import copperstateapparelHero from '@/app/projects/content/copper-state-apparel/copper-state-apparel-hero.png';
+import copperstateapparelScreenshot1 from '@/app/projects/content/copper-state-apparel/artwork-intake.jpg';
+import copperstateapparelScreenshot2 from '@/app/projects/content/copper-state-apparel/customer-paths.jpg';
+import copperstateapparelScreenshot3 from '@/app/projects/content/copper-state-apparel/organization-programs.jpg';
+import copperstateapparelScreenshot4 from '@/app/projects/content/copper-state-apparel/service-sections.jpg';
 import cywireHero from '@/app/projects/content/cywire/1-cywire-master-prompts.png';
 import cywireScreenshot1 from '@/app/projects/content/cywire/platform-blueprint.webp';
 import cywireScreenshot2 from '@/app/projects/content/cywire/platform-catalog.webp';
@@ -129,6 +134,11 @@ export const projectImageImports: Record<string, ProjectImageImports> = {
     demo: null,
     screenshots: [brightpathopsScreenshot1, brightpathopsScreenshot2, brightpathopsScreenshot3, brightpathopsScreenshot4]
   },
+  'copper-state-apparel': {
+    hero: copperstateapparelHero,
+    demo: null,
+    screenshots: [copperstateapparelScreenshot1, copperstateapparelScreenshot2, copperstateapparelScreenshot3, copperstateapparelScreenshot4]
+  },
   'cywire': {
     hero: cywireHero,
     demo: null,
@@ -208,6 +218,13 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
     'interface-inbox.webp': brightpathopsScreenshot2,
     'interface-responsive.webp': brightpathopsScreenshot3,
     'interface-warroom.webp': brightpathopsScreenshot4
+  },
+  'copper-state-apparel': {
+    'copper-state-apparel-hero.png': copperstateapparelHero,
+    'artwork-intake.jpg': copperstateapparelScreenshot1,
+    'customer-paths.jpg': copperstateapparelScreenshot2,
+    'organization-programs.jpg': copperstateapparelScreenshot3,
+    'service-sections.jpg': copperstateapparelScreenshot4
   },
   'cywire': {
     '1-cywire-master-prompts.png': cywireHero,
@@ -326,7 +343,7 @@ export function getProjectImageByFilename(projectId: string, filename: string): 
 }
 
 // List of all available project IDs
-export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'cywire', 'email', 'grok-bot', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'topwebworks'];
+export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'email', 'grok-bot', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'topwebworks'];
 
 // Note: Console logging removed to reduce build noise
 
@@ -351,6 +368,11 @@ export { brightpathopsScreenshot1 };
 export { brightpathopsScreenshot2 };
 export { brightpathopsScreenshot3 };
 export { brightpathopsScreenshot4 };
+export { copperstateapparelHero };
+export { copperstateapparelScreenshot1 };
+export { copperstateapparelScreenshot2 };
+export { copperstateapparelScreenshot3 };
+export { copperstateapparelScreenshot4 };
 export { cywireHero };
 export { cywireScreenshot1 };
 export { cywireScreenshot2 };

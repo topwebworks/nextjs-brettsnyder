@@ -7,6 +7,7 @@ export const PROJECT_IDS: readonly string[] = [
   'amw-hardscape',
   'analytics-workbench',
   'brightpath-ops',
+  'copper-state-apparel',
   'cywire',
   'email',
   'grok-bot',
@@ -20,7 +21,7 @@ export const PROJECT_IDS: readonly string[] = [
 ] as const;
 
 // Project count for quick reference
-export const PROJECT_COUNT = 13;
+export const PROJECT_COUNT = 14;
 
 // Type for project ID validation
 export type ProjectId = typeof PROJECT_IDS[number];

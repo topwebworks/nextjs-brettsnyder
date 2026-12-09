@@ -13,6 +13,21 @@ export interface LatestProject {
 
 export const latestProjects: LatestProject[] = [
   {
+    "id": "copper-state-apparel",
+    "title": "Copper State Apparel Co.",
+    "excerpt": "A Shopify storefront rebuilt for B2B branding, with custom Horizon sections, new navigation, collection filters, and local search content.",
+    "category": "E-commerce",
+    "publishDate": "2026-12-09",
+    "technologies": [
+      "Shopify",
+      "Horizon",
+      "Liquid",
+      "JavaScript",
+      "Shopify Forms",
+      "Search & Discovery"
+    ]
+  },
+  {
     "id": "analytics-workbench",
     "title": "Analytics Workbench",
     "excerpt": "A tracking debugger that follows events across pages and embedded forms, then shows where to fix the gaps.",
@@ -26,21 +41,6 @@ export const latestProjects: LatestProject[] = [
       "Vite",
       "GTM",
       "GA4",
-      "Vercel"
-    ]
-  },
-  {
-    "id": "grok-bot",
-    "title": "Director",
-    "excerpt": "Director keeps Grok Bot instructions, research and saved progress available across sessions and resets.",
-    "category": "AI Automation",
-    "publishDate": "2026-10-11",
-    "technologies": [
-      "Next.js",
-      "TypeScript",
-      "Supabase",
-      "Grok Bot",
-      "QStash",
       "Vercel"
     ]
   }

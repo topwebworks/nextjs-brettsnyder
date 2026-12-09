@@ -159,3 +159,20 @@ Final validation: all 13 generated project records are current. Lint, typecheck 
 Development tests run locally only, outside build/install/deployment hooks. The existing production `prebuild` generates project data, the resume, and the cover letter; keep those required content steps. See `AGENTS.md` and `CLAUDE.md`.
 
 Deployment exclusion review on 2026-11-25: `.vercelignore` excludes all five `scripts/check-*.*` development checks, test/spec files, coverage, and the documentation containing baseline fixtures. No build, install, or deployment hook runs development tests. All 17 current production file traces contain zero first-party tests, local checks, or baseline fixtures. Keep the checks in the repository for explicit local use.
+
+
+## Copper State Apparel Case Study
+
+Added 2026-12-09 in `src/app/projects/content/copper-state-apparel/`, using the existing project template and the same hero as the Top Web Works article. The narrative explains the rebuild of all existing pages, customer paths and menus, custom Horizon sections and the official 4.5.0 upgrade, existing catalog organization, Search & Discovery filters, organization collections, artwork intake, service and city content, and search work.
+
+The image set is limited to the shared hero and four reviewed captures: customer paths, service-page design, the school program, and artwork intake. Retail and repeated city-layout captures were left out. New copy contains no em dashes, subscription details, service prices, or unsupported performance claims.
+
+Local validation passed: content generation, lint, type checking, production build, gallery interaction, image loading, project listing, sitemap and llms.txt inclusion, social image, and dark/light rendering at desktop and phone widths. Existing resume and cover-letter PDF bytes are preserved. Brett approved publication after the final editorial pass on 2026-12-09.
+
+Review update, 2026-12-09: removed the handoff section from the Copper State case study. Client training is not presented as a standard inclusion.
+
+Technical review, 2026-12-09: the case study explains adaptation to Horizon's nested theme blocks, layout rules, reusable sections, and editor updates separately from the official 4.5.0 upgrade. It also records Brett's trial of Shopify's AI block generator and the scoping and reuse problems with that output. Its generated code was not used on the site; Brett built his own custom sections.
+
+Final editorial review, 2026-12-09: tightened the narrative, headings, and captions; preserved the existing-catalog distinction, complete page rebuild, and technical scope. The article explicitly states that Shopify-generated code was not used and the production sections are Brett's own work. No owner name, handoff offer, subscription details, or em dashes appear in the case study.
+
+Added the existing Project Takeaways block with six short bullets covering the page and menu rebuild, custom sections, catalog filters, organization merchandise and artwork intake, service/city pages, and search work. It summarizes delivered work without performance or revenue claims.
