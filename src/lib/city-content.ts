@@ -21,7 +21,7 @@ type CityContent = {
 
 export const cityContent: Record<City['slug'], CityContent> = {
   'queen-creek': {
-    description: 'Queen Creek, AZ web designer and developer for small-business websites, Shopify stores, and SEO. Work directly with Brett Snyder on Next.js/React and Liquid.',
+    description: 'Web designer and developer in Queen Creek, AZ, for Next.js websites and Shopify stores. SEO, digital marketing, and lead capture from Brett Snyder.',
     contextTitle: "Make the homepage useful",
     approachTitle: "What happens after someone gets in touch?",
     focus: {"title":"Make it easy to get in touch","text":"I include SEO, AEO, and GEO setup, then check the details customers use: the contact button, form confirmation, and message to the person answering the inquiry. The AMW case study shows how I put those pieces together."},
@@ -46,7 +46,7 @@ export const cityContent: Record<City['slug'], CityContent> = {
     ],
   },
   gilbert: {
-    description: "Small business web design, SEO, and Shopify development for Gilbert, AZ. Work with Brett Snyder, who also ran Funastics in Gilbert.",
+    description: "Web designer and developer serving Gilbert, AZ, with SEO and digital marketing experience. Brett Snyder builds websites and Shopify stores and ran Funastics.",
     contextTitle: "I've run a business in Gilbert",
     approachTitle: "Make the website match the rest of your business",
     focus: {"title":"Keep the message consistent","text":"The flyer, website, and follow-up should sound like the same business. My Funastics and print projects show how I approach that. I also handle SEO, AEO, and GEO setup so your business and services are clearly described on the site."},
@@ -71,7 +71,7 @@ export const cityContent: Record<City['slug'], CityContent> = {
     ],
   },
   chandler: {
-    description: "Web design, SEO, and Shopify development for Chandler, AZ businesses. Brett Snyder builds from your designs and helps your team manage updates.",
+    description: "Web designer and developer serving Chandler, AZ. Brett Snyder builds Next.js websites, Shopify stores, and marketing pages with SEO and analytics.",
     contextTitle: "Have a design ready to build?",
     approachTitle: "Make the next update easier",
     focus: {"title":"Keep the site easy to update","text":"A team needs to keep its pages accurate after launch. I plan content settings and reusable page sections around the updates people actually make. SEO, AEO, and GEO setup is part of that work, alongside the design and development."},
@@ -96,7 +96,7 @@ export const cityContent: Record<City['slug'], CityContent> = {
     ],
   },
   tempe: {
-    description: 'Small-business websites, SEO, and Shopify web design for Tempe, AZ. Work with Brett Snyder on Next.js/React, Liquid development, and product interfaces.',
+    description: 'Web designer and developer serving Tempe, AZ. Next.js websites, Shopify stores, SEO, and digital marketing experience from Brett Snyder.',
     contextTitle: "What do you need the site to do?",
     approachTitle: "Start with the main task",
     focus: {"title":"Give each page a clear job","text":"I plan SEO, AEO, and GEO for the public pages, then look at how people use them. A store needs a clear way to find and buy a product. A business site needs a clear way to ask a question or request a quote. My product work shows how I build around those tasks."},
@@ -121,7 +121,7 @@ export const cityContent: Record<City['slug'], CityContent> = {
     ],
   },
   'san-tan-valley': {
-    description: "Small business web design, SEO, and Shopify development for San Tan Valley, AZ. Brett Snyder helps you plan a first website or improve the one you have.",
+    description: "Web designer and developer serving San Tan Valley, AZ. Brett Snyder builds websites and Shopify stores with SEO, branding, and digital marketing experience.",
     contextTitle: "What should your first site include?",
     approachTitle: "See how the design works on a phone",
     focus: {"title":"Get the basics ready for launch","text":"Good photos, clear descriptions, contact details, and a working form give a new site something useful to say and do. I plan those alongside the SEO, AEO, and GEO setup. I'll confirm the launch requirements with you before setting a date."},
@@ -146,7 +146,7 @@ export const cityContent: Record<City['slug'], CityContent> = {
     ],
   },
   mesa: {
-    description: "Web design, SEO, and Shopify development for Mesa, AZ. Brett Snyder can review your current site, improve it, and help you track customer inquiries.",
+    description: "Web designer and developer serving Mesa, AZ, with SEO and digital marketing experience. Brett Snyder improves websites, Shopify stores, and lead tracking.",
     contextTitle: "What's worth keeping?",
     approachTitle: "Check what the site is measuring",
     focus: {"title":"Check the numbers behind the website","text":"I can review the site's SEO, AEO, and GEO setup and check how it records inquiries. Analytics Workbench shows how I inspect tracking events. The Shopify and CMS projects show how I work with existing sites and publishing systems."},
@@ -171,7 +171,7 @@ export const cityContent: Record<City['slug'], CityContent> = {
     ],
   },
   'apache-junction': {
-    description: 'Small-business web design, SEO, and Shopify development for Apache Junction, AZ. Next.js/React websites, Liquid storefronts, and clear customer inquiry paths.',
+    description: 'Web designer and developer serving Apache Junction, AZ. Brett Snyder builds websites and Shopify stores, with SEO, digital marketing, and lead capture.',
     contextTitle: "Show customers the work",
     approachTitle: "Follow up when someone reaches out",
     focus: {"title":"Help a visitor take the next step","text":"I plan the SEO, AEO, and GEO setup alongside service details, project examples, and contact options. On AMW, those pages and buttons connect to an estimate form and follow-up system. The case study shows the website work, and the studio article covers what happens after a request arrives."},

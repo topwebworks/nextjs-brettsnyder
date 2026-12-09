@@ -35,8 +35,8 @@ export default function CityPage({ city }: { city: City }) {
     '@context': 'https://schema.org',
     '@graph': [
       personSchema,
-      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: `${city.name} Web Design, SEO & Shopify | Brett Snyder`, description: content.description, primaryImageOfPage: personSchema.image, about: { '@id': personSchema['@id'] }, mainEntity: { '@id': `${url}#service` } },
-      { '@type': 'Service', '@id': `${url}#service`, url, name: `Website design and Shopify development for ${city.name}`, description: content.introduction, serviceType: ['Small-business website design', 'Next.js and React website development', 'Shopify web design and Liquid development', 'Web design and design systems'], provider: { '@id': personSchema['@id'] }, areaServed: { '@type': 'City', name: city.name, containedInPlace: { '@type': 'State', name: 'Arizona' } } },
+      { '@type': 'WebPage', '@id': `${url}#webpage`, url, name: `Web Designer and Developer in ${city.name}, AZ | Brett Snyder`, description: content.description, primaryImageOfPage: personSchema.image, about: { '@id': personSchema['@id'] }, mainEntity: { '@id': `${url}#service` } },
+      { '@type': 'Service', '@id': `${url}#service`, url, name: `Web design and development for ${city.name}, AZ`, description: content.introduction, serviceType: ['Small-business website design', 'Next.js and React website development', 'Shopify web design and Liquid development', 'Web design and design systems', 'Technical SEO', 'Marketing website development'], provider: { '@id': personSchema['@id'] }, areaServed: { '@type': 'City', name: city.name, containedInPlace: { '@type': 'State', name: 'Arizona' } } },
       { '@type': 'BreadcrumbList', itemListElement: [{ '@type': 'ListItem', position: 1, name: 'Home', item: personSchema.url }, { '@type': 'ListItem', position: 2, name: city.name, item: url }] },
       { '@type': 'FAQPage', '@id': `${url}#faq`, mainEntity: faqs.map(faq => ({ '@type': 'Question', name: faq.q, acceptedAnswer: { '@type': 'Answer', text: faq.a.join(' ') } })) },
     ],
@@ -75,9 +75,10 @@ export default function CityPage({ city }: { city: City }) {
               </div>
               <div className={styles.textContent}>
                 <div className={styles.textHeader}>
-                  <h1 className={`${styles.textTitle} ${cityStyles.cityTitle}`}>Web design in {city.name}, AZ</h1>
-                  <ListenButton targetId={['city-story', 'city-services', 'selected-work', 'city-faq']} title={`Web design in ${city.name}, AZ. ${content.introduction}`} className={styles.listen} />
+                  <h1 className={`${styles.textTitle} ${cityStyles.cityTitle}`}>Web Designer and Developer in {city.name}, AZ</h1>
+                  <ListenButton targetId={['city-story', 'city-services', 'selected-work', 'city-faq']} title={`Web designer and developer in ${city.name}, AZ. ${content.introduction}`} className={styles.listen} />
                   <p className={styles.textIntroduction}>{content.introduction}</p>
+                  <p className={styles.textIntroduction}>My work also covers SEO and digital marketing, including landing pages, analytics, and lead capture.</p>
                 </div>
                 <div id="city-story" className={styles.personalStorySections}>
                   <section className={styles.personalStorySection}>

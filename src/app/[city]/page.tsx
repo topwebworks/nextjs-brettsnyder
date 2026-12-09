@@ -20,7 +20,7 @@ function findCity(slug: string) {
 
 export async function generateMetadata({ params }: Props): Promise<Metadata> {
   const city = findCity((await params).city);
-  const title = `${city.name} Web Design, SEO & Shopify`;
+  const title = `Web Designer and Developer in ${city.name}, AZ`;
   const description = cityContent[city.slug].description;
   return {
     title,
