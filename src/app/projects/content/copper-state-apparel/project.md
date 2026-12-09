@@ -1,5 +1,6 @@
 ---
 title: "Copper State Apparel Co."
+seoTitle: "Copper State Apparel: Shopify Website Redesign"
 description: "A Shopify storefront rebuilt for B2B branding, with custom Horizon sections, new navigation, collection filters, and local search content."
 contentTitle: "Rebuilding the Store Around the Business"
 achievementTitle: "Project Takeaways"

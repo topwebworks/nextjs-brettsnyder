@@ -1,5 +1,6 @@
 ---
 title: "Master Blocks"
+seoTitle: "Master Blocks: CMS Landing Page Design System"
 description: "A reusable HTML/CSS landing-page library for six product brands, built so the marketing team could assemble and edit campaigns in their existing CMS."
 contentTitle: "Landing-page library for six brands"
 achievementTitle: ""

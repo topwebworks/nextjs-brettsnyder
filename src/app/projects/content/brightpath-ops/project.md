@@ -1,5 +1,6 @@
 ---
 title: Brightpath Operations
+seoTitle: "Brightpath Operations: UI Design Prototype"
 description: "An operations UI prototype for finding urgent issues, acting on them, and checking whether the fix worked."
 contentTitle: Only What Needs Attention
 technologies:

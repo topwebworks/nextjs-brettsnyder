@@ -1,5 +1,6 @@
 {
   "_WARNING": "IMPORTANT: The contents of this file are auto-generated. Manual changes will be overwritten when the generator runs.",
+  "seoTitle": "Analytics Workbench: Website Tracking Debugger",
   "title": "Analytics Workbench",
   "description": "A tracking debugger that follows events across pages and embedded forms, then shows where to fix the gaps.",
   "technologies": [

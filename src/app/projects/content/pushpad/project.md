@@ -1,5 +1,6 @@
 ---
 title: "PushPad"
+seoTitle: "PushPad: Interactive Learning Platform"
 description: "A supplemental learning platform with focused lesson pads, interactive practice, mastery checks and educator-controlled learning paths."
 contentTitle: "Supplemental Learning, One Concept at a Time"
 achievementTitle: ""

@@ -1,5 +1,6 @@
 ---
 title: "Design Systems"
+seoTitle: "Design Systems for Websites, Shopify and Email"
 description: "How I use shared styles, reusable components and working prototypes across email, Shopify and client sites."
 contentTitle: "Design Systems: The Habit I Never Named"
 achievementTitle: ""

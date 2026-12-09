@@ -1,5 +1,6 @@
 ---
 title: "Shopify Tips"
+seoTitle: "Shopify Development Tips: Liquid and Themes"
 description: "Practical Shopify notes on theme selection, Liquid and schema, staging workflows, and content structure for building scalable, maintainable stores."
 contentTitle: "Shopify Tips"
 achievementTitle: "Key Takeaways"

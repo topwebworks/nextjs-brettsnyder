@@ -11,6 +11,7 @@ export interface KeyAchievement {
 export interface ProjectData {
   id: string;
   title: string;
+  seoTitle?: string;
   description: string;
   technologies: string[];
   category: string;

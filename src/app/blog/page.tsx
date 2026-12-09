@@ -21,11 +21,11 @@ import { siteConfig } from '@/lib/config';
 // Page metadata
 export const metadata: Metadata = {
   alternates: { canonical: '/blog' },
-  title: 'Blog',
+  title: 'Web Design & Development Blog',
   description: 'Blog posts by Brett Snyder on design systems, Shopify, digital art, and running a small business, written from real projects.',
   openGraph: {
     siteName: 'Brett Snyder',
-    title: 'Blog',
+    title: 'Web Design & Development Blog | Brett Snyder',
     description: 'Blog posts by Brett Snyder on design systems, Shopify, digital art, and running a small business, written from real projects.',
     type: 'website',
     images: [shareImage],

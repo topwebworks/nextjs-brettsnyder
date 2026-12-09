@@ -4,12 +4,12 @@ import ToolsPage from './ToolsPageClient';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/tools' },
-  title: 'Tools',
+  title: 'Web Development Tools & Workflow',
   description:
     'The software, hardware, and workflow tools Brett Snyder uses for development, design, and productivity.',
   openGraph: {
     siteName: 'Brett Snyder',
-    title: 'Tools | Brett Snyder',
+    title: 'Web Development Tools & Workflow | Brett Snyder',
     description:
       'The software, hardware, and workflow tools Brett Snyder uses for development, design, and productivity.',
     type: 'website',

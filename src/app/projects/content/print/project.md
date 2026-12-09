@@ -1,5 +1,6 @@
 ---
 title: "Graphic Design"
+seoTitle: "Graphic Design Portfolio: Branding and Print"
 description: "Catalogs, direct mail, brand identity, editorial design and product illustration from my print and graphic design work."
 contentTitle: "Before Web, there was Print"
 achievementTitle: ""

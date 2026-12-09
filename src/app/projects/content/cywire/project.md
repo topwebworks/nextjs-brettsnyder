@@ -1,5 +1,6 @@
 ---
 title: "CyWire Master Prompts"
+seoTitle: "CyWire: AI Prompt Builder and SaaS Development"
 description: "Tools for building, testing and sharing portable Master Prompts, with typed inputs, output schemas and version history."
 contentTitle: "A Workspace for Master Prompts"
 achievementTitle: ""

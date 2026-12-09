@@ -5,12 +5,12 @@ import { faqs } from './faq';
 
 export const metadata: Metadata = {
   alternates: { canonical: '/about' },
-  title: 'About',
+  title: { absolute: 'About Brett Snyder | Web Designer & Developer' },
   description:
     "Brett Snyder, a designer-turned-developer in Queen Creek, AZ, builds SaaS, design systems, and Shopify experiences. Read his 22 LinkedIn recommendations.",
   openGraph: {
     siteName: 'Brett Snyder',
-    title: 'About Brett Snyder',
+    title: 'About Brett Snyder | Web Designer & Developer',
     description:
       "Brett Snyder, a designer-turned-developer in Queen Creek, AZ, builds SaaS, design systems, and Shopify experiences. Read his 22 LinkedIn recommendations.",
     type: 'website',

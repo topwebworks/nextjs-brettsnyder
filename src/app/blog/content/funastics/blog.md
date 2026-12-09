@@ -1,6 +1,7 @@
 ---
 # PROJECT METADATA - Remove comments after editing
 title: "Funastics"
+seoTitle: "Funastics: Branding and Marketing a Kids Gym"
 description: "Funastics was a kids' gym where skills, confidence, and character grew through fun. Strong branding and smart systems made it feel bigger than one location."
 contentTitle: "Champions For Life"
 achievementTitle: "Key Takeaways"

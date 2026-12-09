@@ -32,14 +32,15 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
     }
     
     const hero = getBlogImages(slug).hero;
+    const title = blogData.seoTitle || blogData.title;
 
     return {
-      title: blogData.title,
+      title,
       alternates: { canonical: `/blog/${slug}` },
       description: blogData.description,
       openGraph: {
         siteName: 'Brett Snyder',
-        title: blogData.title,
+        title: `${title} | Brett Snyder`,
         description: blogData.description,
         type: 'article',
         publishedTime: blogData.publishDate,
@@ -48,7 +49,7 @@ export async function generateMetadata({ params }: BlogPageProps): Promise<Metad
       },
       twitter: {
         card: 'summary_large_image',
-        title: blogData.title,
+        title: `${title} | Brett Snyder`,
         description: blogData.description,
       },
     };

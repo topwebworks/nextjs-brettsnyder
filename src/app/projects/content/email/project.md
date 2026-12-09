@@ -1,5 +1,6 @@
 ---
 title: "Master Email"
+seoTitle: "Master Email: HTML Email Design and Development"
 description: "The master template I used for AOP emails, with reusable rows and brand recipes, plus earlier custom campaigns from Pearson Online Learning."
 contentTitle: "AOP master template and Pearson campaigns"
 achievementTitle: ""

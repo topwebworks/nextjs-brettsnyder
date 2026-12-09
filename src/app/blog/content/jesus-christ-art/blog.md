@@ -1,6 +1,7 @@
 ---
 # BLOG METADATA - Remove comments after editing
 title: "Jesus Christ Art"
+seoTitle: "Jesus Christ Art: Digital Portrait Series"
 description: "Original portrait series of Jesus Christ created in Photoshop between 2023-2024. This local free outreach project soon expanded to the JesusChrist.art website."
 contentTitle: "Digital Composite Portrait Series"
 achievementTitle: "Key Takeaways"

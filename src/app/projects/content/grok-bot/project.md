@@ -1,5 +1,6 @@
 ---
 title: "Director"
+seoTitle: "Director: AI Chat Workflows and Saved Context"
 description: "Director keeps Grok Bot instructions, research and saved progress available across sessions and resets."
 contentTitle: "Director: Building Bots in a World of Resets"
 achievementTitle: "Durable Work & Recovery"

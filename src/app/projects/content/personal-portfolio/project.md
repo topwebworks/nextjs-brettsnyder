@@ -1,5 +1,6 @@
 ---
 title: Personal Portfolio
+seoTitle: "Next.js and React Portfolio Website"
 description: >-
   A Next.js portfolio with a design system, live component demos and Markdown publishing.
 contentTitle: 'Design system and Markdown publishing'

@@ -1,5 +1,6 @@
 ---
 title: "Monarch Catalog"
+seoTitle: "Monarch Catalog: Responsive Website Prototype"
 description: "A responsive HTML/CSS prototype built from supplied designs, with shared styles, Material controls and a working page flow for the Angular team."
 contentTitle: "HTML/CSS prototype for Angular handoff"
 achievementTitle: ""

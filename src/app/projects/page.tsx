@@ -24,11 +24,11 @@ import { siteConfig } from '@/lib/config';
 // Page metadata
 export const metadata: Metadata = {
   alternates: { canonical: '/projects' },
-  title: 'Projects',
+  title: 'Web Design & Development Portfolio',
   description: 'Projects by Brett Snyder: SaaS platforms, design systems, Shopify Plus migrations, client marketing sites, and prototypes, with the results behind each.',
   openGraph: {
     siteName: 'Brett Snyder',
-    title: 'Projects',
+    title: 'Web Design & Development Portfolio | Brett Snyder',
     description: 'Projects by Brett Snyder: SaaS platforms, design systems, Shopify Plus migrations, client marketing sites, and prototypes, with the results behind each.',
     type: 'website',
     images: [shareImage],

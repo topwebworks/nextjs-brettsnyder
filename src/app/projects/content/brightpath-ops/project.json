@@ -1,5 +1,6 @@
 {
   "_WARNING": "IMPORTANT: The contents of this file are auto-generated. Manual changes will be overwritten when the generator runs.",
+  "seoTitle": "Brightpath Operations: UI Design Prototype",
   "title": "Brightpath Operations",
   "description": "An operations UI prototype for finding urgent issues, acting on them, and checking whether the fix worked.",
   "technologies": [

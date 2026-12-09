@@ -1,5 +1,6 @@
 ---
 title: "Shopify Plus Migrations"
+seoTitle: "Shopify Plus Migrations: Custom Liquid Sections"
 description: "A reusable Liquid section system for AOP and Ignite Christian Academy, from brand rules and editor settings to complete Shopify Plus storefronts."
 contentTitle: "A Marketing Design System in Liquid"
 achievementTitle: ""

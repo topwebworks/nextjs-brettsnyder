@@ -626,6 +626,7 @@ async function processContentMarkdownToJson(contentId, contentDir, contentType) 
     const useExistingJson = existingJson && !forceRegeneration;
     
     const jsonData = {
+      seoTitle: frontmatter.seoTitle || undefined,
       title: frontmatter.title || (useExistingJson ? existingJson?.title : undefined) || `Untitled ${contentType}`,
       description: frontmatter.description || (useExistingJson ? existingJson?.description : undefined) || '',
       technologies: frontmatter.technologies || frontmatter.tags || (useExistingJson ? existingJson?.technologies : undefined) || [],

@@ -1,5 +1,6 @@
 ---
 title: "AMW Hardscape Solutions"
+seoTitle: "AMW Hardscape: Website Design and Lead Capture"
 description: "A contractor website built from reusable sections, connected to lead follow-up, local search and ongoing marketing."
 contentTitle: "From Design System to Marketing System"
 achievementTitle: ""

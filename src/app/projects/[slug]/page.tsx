@@ -32,21 +32,22 @@ export async function generateMetadata({ params }: ProjectPageProps): Promise<Me
     }
     
     const hero = getProjectImages(slug).hero;
+    const title = projectData.seoTitle || projectData.title;
 
     return {
-      title: projectData.title,
+      title,
       alternates: { canonical: `/projects/${slug}` },
       description: projectData.description,
       openGraph: {
         siteName: 'Brett Snyder',
-        title: projectData.title,
+        title: `${title} | Brett Snyder`,
         description: projectData.description,
         type: 'website',
         images: [hero ? { url: hero.src, width: hero.width, height: hero.height, alt: projectData.title } : shareImage],
       },
       twitter: {
         card: 'summary_large_image',
-        title: projectData.title,
+        title: `${title} | Brett Snyder`,
         description: projectData.description,
       },
     };

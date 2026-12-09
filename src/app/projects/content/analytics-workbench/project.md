@@ -1,5 +1,6 @@
 ---
 title: Analytics Workbench
+seoTitle: "Analytics Workbench: Website Tracking Debugger"
 description: "A tracking debugger that follows events across pages and embedded forms, then shows where to fix the gaps."
 contentTitle: Finding Where Tracking Breaks
 technologies:
