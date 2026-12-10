@@ -85,7 +85,7 @@ Each treatment page follows the same order: why the treatment matters, what it c
 
 ## Moving the store
 
-I imported all 45 products and their 70 variants from Wix, keeping the Wix URL names so every old product link could redirect to its new page. Every product photo was re-exported at the same size, with a white background and matching padding.
+I imported all 45 products and their 70 variants from Wix, keeping the Wix URL names so every old product link could redirect to its new page. The product photos came in mixed sizes and formats, so I resized every one to 1200 by 1200 pixels, with a white background and matching padding. Product grids now line up cleanly.
 
 Collections fill automatically from product tags. The Shop menu groups them as Cleanse & Prep, Treat & Protect, homecare kits, and professional lash supplies. Products also carry skin type and skin concern fields that appear as Search & Discovery filters next to availability, price, type, and size. Shipping rates carry over from Wix, local pickup is free, and Shopify handles Arizona sales tax.
 
