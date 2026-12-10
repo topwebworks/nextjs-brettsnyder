@@ -26,7 +26,7 @@ keyAchievements:
     description: "A Shopify website and store with Mangomint booking built in."
     metrics:
       - "Moved the website and its 45-product store from Wix to Shopify."
-      - "Adapted custom sections for Horizon 4.5.0 without editing core files."
+      - "Built custom sections on Horizon 4.5.0 without editing core files."
       - "Built Mangomint booking and web chat into every page."
       - "Wrote most of the site's content, including ten service pages, six city pages, and a skin care blog."
       - "Set up collections and Search & Discovery filters, including skin type and concern."
@@ -67,9 +67,9 @@ Book Now is the main call to action, with tap-to-call second. Mangomint's web ch
 
 ## Custom sections on Horizon
 
-The theme is Shopify's official Horizon, version 4.5.0. I brought over custom sections from my earlier Horizon work and updated them for this version, clearing the theme check errors and replacing dependencies left over from an older theme.
+The theme is Shopify's official Horizon, version 4.5.0. Custom sections handle the page headers, service layouts, FAQs, in-page navigation, and footer, each tailored to the spa's content and brand.
 
-I converted the header slider, benefits, and footer sections to [theme blocks](https://shopify.dev/docs/storefronts/themes/architecture/blocks), so each title, text, and button can be selected in the theme editor. For the most-used sections, the CSS and JavaScript load once per page instead of once for every copy of the section. I made those changes in small rounds and checked each one with a script that renders the old and new Liquid and compares the resulting styles element by element. The header slider alone was checked across 152 setting combinations.
+The header slider, benefits, and footer sections use [theme blocks](https://shopify.dev/docs/storefronts/themes/architecture/blocks), so each title, text, and button can be selected in the theme editor. For the most-used sections, the CSS and JavaScript load once per page instead of once for every copy of the section. I made those optimizations in small rounds and checked each one with a script that renders the Liquid before and after and compares the resulting styles element by element. The header slider alone was checked across 152 setting combinations.
 
 Horizon only offers a transparent header on the home, product, and collection templates. Inner pages that open with a photo band now get it too. Horizon's core files stay untouched, which keeps future theme updates easier to apply.
 
