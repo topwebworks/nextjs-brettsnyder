@@ -27,7 +27,7 @@ media:
 
 ## The Brief
 
-I built and maintain AMW Hardscape Solutions' website and marketing for Brad, a licensed contractor serving Arizona's East Valley. The site needs to show the quality of his work, help a homeowner understand the service and make the next step clear.
+I built and maintain AMW Hardscape Solutions' website and marketing for Brad, a licensed contractor serving Arizona's East Valley. The site needs to show the quality of his work, help a homeowner understand the service and make the next step clear. His previous website was sparse, with too little content to rank well in search, so I wrote most of the content and messaging for the new one.
 
 That work extends past the website. I also manage the lead pipeline, follow-up, review requests, local search, content, email and paid campaigns through Top Web Works.
 

@@ -54,7 +54,7 @@ media:
 
 Copper State Apparel Co. creates branded apparel and marketing materials for businesses, schools, and organizations. Customers get help choosing garments, colors, and logo placement. The website needed to make that guidance clear.
 
-The owner asked Top Web Works to clean up and organize an existing Shopify store. I rebuilt all of the existing pages and added service, program, and city pages as the project expanded.
+The owner asked Top Web Works to clean up and organize an existing Shopify store. The products were in place, but the store had very little written content, so search engines had little to learn about the business. I rebuilt all of the existing pages, added service, program, and city pages as the project expanded, and wrote most of the content and messaging.
 
 ## Three ways to start
 
