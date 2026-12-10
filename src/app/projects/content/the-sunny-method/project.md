@@ -1,7 +1,7 @@
 ---
 title: "The Sunny Method"
 seoTitle: "The Sunny Method: Wix to Shopify Spa Website"
-description: "A Queen Creek spa's Wix website and store rebuilt on Shopify, with Mangomint booking and chat, treatment pages, a migrated catalog, and local search content."
+description: "A Queen Creek spa's Wix website and store rebuilt on Shopify, with Mangomint booking and chat built in, treatment pages, a migrated catalog, and local search content."
 contentTitle: "Moving a Spa from Wix to Shopify"
 achievementTitle: "Project Takeaways"
 technologies:
@@ -23,14 +23,15 @@ keyAchievements:
   - type: "technical"
     icon: "✓"
     title: "Wix to Shopify Rebuild"
-    description: "A new Shopify website and store for a spa that books through Mangomint."
+    description: "A Shopify website and store with Mangomint booking built in."
     metrics:
       - "Moved the website and its 45-product store from Wix to Shopify."
       - "Adapted custom sections for Horizon 4.5.0 without editing core files."
-      - "Put Mangomint booking and web chat on every page."
+      - "Built Mangomint booking and web chat into every page."
       - "Added ten service pages, six city pages, and a skin care blog."
       - "Set up collections and Search & Discovery filters, including skin type and concern."
-      - "Added SEO, AEO, and GEO metadata, structured data, and redirects for the old Wix URLs."
+      - "Added SEO, AEO, and GEO metadata and structured data."
+      - "Launch scope runs from redirects and DNS to Search Console, Tag Manager, and GA4."
 media:
   items:
     - type: image
@@ -52,17 +53,17 @@ media:
 
 ## The brief
 
-The Sunny Method is an aesthetics, permanent makeup, and lash spa in Queen Creek, Arizona. Its website and online store ran on Wix, and clients already booked appointments through Mangomint.
+The Sunny Method is an aesthetics, permanent makeup, and lash spa in Queen Creek, Arizona. Its website and online store ran on Wix, and clients booked through Mangomint, but the two weren't connected. Book Now links sent visitors to a separate booking page, and messages came in through Wix chat and a third-party contact form.
 
-I moved the site and store to Shopify, so the owner works in two systems: Shopify for the website and shop, and Mangomint for everything at the spa. The spa is also preparing to move to a new location, so the site had to share that news while keeping the current address in its business details until the move.
+I rebuilt the site and store on Shopify and connected them to Mangomint, so booking, chat, and shopping now happen on one website. The spa is also preparing to move to a new location, so the site had to share that news while keeping the current address in its business details until the move.
 
-## Booking stays in Mangomint
+## Booking built into the site
 
-Mangomint is built for in-person spa work. It handles booking, in-spa payments, gift cards, and appointment reminders, so none of that was rebuilt in Shopify.
+Mangomint is built for in-person spa work, and it already ran booking, in-spa payments, and appointment reminders. The new site connects to it instead of duplicating it.
 
-Mangomint's script loads from a custom section in the header and puts the booking window and web chat on every page. Horizon's header doesn't accept extra blocks, so a small script places a Book Now button beside the cart and puts it back after changes in the theme editor. Named booking links carry Mangomint's trigger, so they open the booking window on the page instead of sending visitors away.
+Mangomint's script loads from a custom section in the header and puts the booking window and web chat on every page. Horizon's header doesn't accept extra blocks, so a small script places a Book Now button beside the cart and keeps it there after changes in the theme editor. Named booking links carry Mangomint's trigger, so they open the booking window right on the page.
 
-Book Now is the main call to action, with tap-to-call second. Chat, phone, and free consultations that book online take the place of contact forms. The chat bubble covered the checkout button in the cart drawer, so it now hides while a drawer, modal, or the mobile menu is open. The footer newsletter signup uses Shopify's native customer form, and Shopify Email sends the newsletter.
+Book Now is the main call to action, with tap-to-call second. Mangomint's web chat replaced Wix chat and the contact form, so client messages stay in the same system as appointments, and free consultations book online. Gift cards moved from Wix to Mangomint, where clients use them at the spa. The chat bubble steps aside while the cart drawer, a modal, or the mobile menu is open, so it never covers the checkout button. The footer newsletter signup uses Shopify's native customer form, and Shopify Email sends the newsletter.
 
 ## Custom sections on Horizon
 
@@ -96,7 +97,7 @@ Six city pages cover Queen Creek, San Tan Valley, Gilbert, Chandler, Mesa, and F
 
 The SEO, AEO, and GEO work gave every product, collection, page, and post its own search title and description. A crawl of the storefront confirmed one main heading per page, correct canonical links, and valid structured data for the business, breadcrumbs, products, articles, and FAQs. Photo headers and inset images now load as responsive images with descriptive text instead of CSS backgrounds. The upcoming move appears on the homepage and in the FAQs, so search engines and AI answers can pick it up before the new spa opens.
 
-For launch, I redirected the old Wix pages, products, and form links, and imported the customer list without opting anyone into marketing. I moved the domain's DNS from Wix to GoDaddy, where the domain is registered, pointed it at Shopify, kept the existing email records, and added SPF and DMARC records.
+For launch, I redirected the old Wix pages, products, and form links, and imported the customer list without opting anyone into marketing. I moved the domain's DNS from Wix to GoDaddy, where the domain is registered, pointed it at Shopify, kept the existing email records, and added SPF and DMARC records. Launch also includes Google Search Console, Google Tag Manager, and GA4 setup, the full-service work a small business usually has to hire an agency for.
 
 ![The Queen Creek page leads with the services and studio details local clients look for](queen-creek-page.jpg)
 

@@ -186,3 +186,5 @@ Added 2026-12-10 in `src/app/projects/content/the-sunny-method/`, using the exis
 Images: the shared hero plus four live captures (Services header and jump bar, the Facials visit section, Shop All with filters, and the Queen Creek page). The Services crop stops above its testimonial so the Stormy O. quote appears once. Copy names no owner, prices, unconfirmed integrations (inventory sync, intake forms, chat inbox delivery) or performance claims, and contains no em dashes.
 
 Validation: content generation, type check, lint, production build, and a rendered check of the project page and projects list.
+
+Framing (Brett, 2026-12-10): Wix never integrated Mangomint, so the spa always used two systems. Present the rebuild as connecting booking, chat and shopping on one site, never as added complexity. Launch scope includes Search Console, Tag Manager and GA4 setup, described as full-service work usually handled by an agency.

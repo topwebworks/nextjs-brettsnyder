@@ -15,7 +15,7 @@ export const latestProjects: LatestProject[] = [
   {
     "id": "the-sunny-method",
     "title": "The Sunny Method",
-    "excerpt": "A Queen Creek spa's Wix website and store rebuilt on Shopify, with Mangomint booking and chat, treatment pages, a migrated catalog, and local search content.",
+    "excerpt": "A Queen Creek spa's Wix website and store rebuilt on Shopify, with Mangomint booking and chat built in, treatment pages, a migrated catalog, and local search content.",
     "category": "E-commerce",
     "publishDate": "2026-12-10",
     "technologies": [
