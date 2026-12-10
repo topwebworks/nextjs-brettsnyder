@@ -178,3 +178,11 @@ Technical review, 2026-12-09: the case study explains adaptation to Horizon's ne
 Final editorial review, 2026-12-09: tightened the narrative, headings, and captions; preserved the existing-catalog distinction, complete page rebuild, and technical scope. The article explicitly states that Shopify-generated code was not used and the production sections are Brett's own work. No owner name, handoff offer, subscription details, or em dashes appear in the case study.
 
 Added the existing Project Takeaways block with six short bullets covering the page and menu rebuild, custom sections, catalog filters, organization merchandise and artwork intake, service/city pages, and search work. It summarizes delivered work without performance or revenue claims.
+
+## The Sunny Method Case Study
+
+Added 2026-12-10 in `src/app/projects/content/the-sunny-method/`, using the existing project template and the same hero as the Top Web Works article (Brett's homepage capture). Its 2026-12-10 publish date lists it before Copper State, as Brett requested. The narrative covers the Wix-to-Shopify move, Mangomint booking and chat, custom Horizon 4.5.0 sections and the theme-block conversion, treatment pages, the catalog move and filters, city pages, search work, redirects and DNS cutover.
+
+Images: the shared hero plus four live captures (Services header and jump bar, the Facials visit section, Shop All with filters, and the Queen Creek page). The Services crop stops above its testimonial so the Stormy O. quote appears once. Copy names no owner, prices, unconfirmed integrations (inventory sync, intake forms, chat inbox delivery) or performance claims, and contains no em dashes.
+
+Validation: content generation, type check, lint, production build, and a rendered check of the project page and projects list.

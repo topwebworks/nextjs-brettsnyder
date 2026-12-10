@@ -17,11 +17,12 @@ export const PROJECT_IDS: readonly string[] = [
   'print',
   'pushpad',
   'shopify-migrations',
+  'the-sunny-method',
   'topwebworks'
 ] as const;
 
 // Project count for quick reference
-export const PROJECT_COUNT = 14;
+export const PROJECT_COUNT = 15;
 
 // Type for project ID validation
 export type ProjectId = typeof PROJECT_IDS[number];

@@ -98,6 +98,11 @@ import shopifymigrationsScreenshot7 from '@/app/projects/content/shopify-migrati
 import shopifymigrationsScreenshot8 from '@/app/projects/content/shopify-migrations/sections-cta.webp';
 import shopifymigrationsScreenshot9 from '@/app/projects/content/shopify-migrations/sections-lead-form.webp';
 import shopifymigrationsScreenshot10 from '@/app/projects/content/shopify-migrations/sections-tabs.webp';
+import thesunnymethodHero from '@/app/projects/content/the-sunny-method/the-sunny-method-hero.png';
+import thesunnymethodScreenshot1 from '@/app/projects/content/the-sunny-method/facial-visit.jpg';
+import thesunnymethodScreenshot2 from '@/app/projects/content/the-sunny-method/queen-creek-page.jpg';
+import thesunnymethodScreenshot3 from '@/app/projects/content/the-sunny-method/service-menu.jpg';
+import thesunnymethodScreenshot4 from '@/app/projects/content/the-sunny-method/shop-filters.jpg';
 import topwebworksHero from '@/app/projects/content/topwebworks/topwebworks-hero.png';
 import topwebworksScreenshot1 from '@/app/projects/content/topwebworks/system-agency.webp';
 import topwebworksScreenshot2 from '@/app/projects/content/topwebworks/system-branding.webp';
@@ -183,6 +188,11 @@ export const projectImageImports: Record<string, ProjectImageImports> = {
     hero: shopifymigrationsHero,
     demo: null,
     screenshots: [shopifymigrationsScreenshot1, shopifymigrationsScreenshot2, shopifymigrationsScreenshot3, shopifymigrationsScreenshot4, shopifymigrationsScreenshot5, shopifymigrationsScreenshot6, shopifymigrationsScreenshot7, shopifymigrationsScreenshot8, shopifymigrationsScreenshot9, shopifymigrationsScreenshot10]
+  },
+  'the-sunny-method': {
+    hero: thesunnymethodHero,
+    demo: null,
+    screenshots: [thesunnymethodScreenshot1, thesunnymethodScreenshot2, thesunnymethodScreenshot3, thesunnymethodScreenshot4]
   },
   'topwebworks': {
     hero: topwebworksHero,
@@ -312,6 +322,13 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
     'sections-lead-form.webp': shopifymigrationsScreenshot9,
     'sections-tabs.webp': shopifymigrationsScreenshot10
   },
+  'the-sunny-method': {
+    'the-sunny-method-hero.png': thesunnymethodHero,
+    'facial-visit.jpg': thesunnymethodScreenshot1,
+    'queen-creek-page.jpg': thesunnymethodScreenshot2,
+    'service-menu.jpg': thesunnymethodScreenshot3,
+    'shop-filters.jpg': thesunnymethodScreenshot4
+  },
   'topwebworks': {
     'topwebworks-hero.png': topwebworksHero,
     'system-agency.webp': topwebworksScreenshot1,
@@ -343,7 +360,7 @@ export function getProjectImageByFilename(projectId: string, filename: string): 
 }
 
 // List of all available project IDs
-export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'email', 'grok-bot', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'topwebworks'];
+export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'email', 'grok-bot', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'the-sunny-method', 'topwebworks'];
 
 // Note: Console logging removed to reduce build noise
 
@@ -441,6 +458,11 @@ export { shopifymigrationsScreenshot7 };
 export { shopifymigrationsScreenshot8 };
 export { shopifymigrationsScreenshot9 };
 export { shopifymigrationsScreenshot10 };
+export { thesunnymethodHero };
+export { thesunnymethodScreenshot1 };
+export { thesunnymethodScreenshot2 };
+export { thesunnymethodScreenshot3 };
+export { thesunnymethodScreenshot4 };
 export { topwebworksHero };
 export { topwebworksScreenshot1 };
 export { topwebworksScreenshot2 };
