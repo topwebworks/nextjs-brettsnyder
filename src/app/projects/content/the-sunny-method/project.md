@@ -28,7 +28,7 @@ keyAchievements:
       - "Moved the website and its 45-product store from Wix to Shopify."
       - "Adapted custom sections for Horizon 4.5.0 without editing core files."
       - "Built Mangomint booking and web chat into every page."
-      - "Added ten service pages, six city pages, and a skin care blog."
+      - "Wrote most of the site's content, including ten service pages, six city pages, and a skin care blog."
       - "Set up collections and Search & Discovery filters, including skin type and concern."
       - "Added SEO, AEO, and GEO metadata and structured data."
       - "Launch scope runs from redirects and DNS to Search Console, Tag Manager, and GA4."
@@ -53,9 +53,9 @@ media:
 
 ## The brief
 
-The Sunny Method is an aesthetics, permanent makeup, and lash spa in Queen Creek, Arizona. Its website and online store ran on Wix, and clients booked through Mangomint, but the two weren't connected. Book Now links sent visitors to a separate booking page, and messages came in through Wix chat and a third-party contact form.
+The Sunny Method is an aesthetics, permanent makeup, and lash spa in Queen Creek, Arizona. Its website and online store ran on Wix, and clients booked through Mangomint, but the two weren't connected. Book Now links sent visitors to a separate booking page, and messages came in through Wix chat and a third-party contact form. The site was also light on content, which gave search engines and AI answers little to work with.
 
-I rebuilt the site and store on Shopify and connected them to Mangomint, so booking, chat, and shopping now happen on one website. The spa is also preparing to move to a new location, so the site had to share that news while its business details keep the current address for now.
+I rebuilt the site and store on Shopify and connected them to Mangomint, so booking, chat, and shopping now happen on one website. I also wrote most of the content and messaging, including the treatment and city pages, FAQs, and blog posts. The spa is preparing to move to a new location, so the site had to share that news while its business details keep the current address for now.
 
 ## Booking built into the site
 
