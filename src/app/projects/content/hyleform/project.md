@@ -85,6 +85,6 @@ A real site also needs to know what visitors do once they arrive. Hyleform can s
 
 Writing the laws down precisely made them testable. The unit tests check that identity, meaning and origin survive every form, layer, split and comparison, and one of them checks every invariant across 300 random sessions of 60 actions each. Playwright runs the acceptance tests in Chromium, Firefox and WebKit. Nothing runs as an inline script, so the pages are ready for a strict Content Security Policy. With reduced motion turned on, every action still works without the animation.
 
-There's a lot left to prove. The catalog is sample content, the watercolor plates are generated illustrations and three of the planets still use temporary images. Voice accuracy and usability also need testing with real people.
+There's a lot left to prove. The catalog is sample content, and the watercolor plates are generated illustrations. Voice accuracy and usability also need testing with real people.
 
 [Visit Hyleform](https://www.hyleform.com) or [read the laws](https://www.hyleform.com/framework.html).
