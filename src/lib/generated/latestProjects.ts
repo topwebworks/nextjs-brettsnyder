@@ -13,6 +13,22 @@ export interface LatestProject {
 
 export const latestProjects: LatestProject[] = [
   {
+    "id": "hyleform",
+    "title": "Hyleform",
+    "excerpt": "A framework concept where information keeps its identity as you unfold it, compare it or change its form, shown with an interactive solar system.",
+    "category": "Prototype",
+    "publishDate": "2026-12-12",
+    "technologies": [
+      "TypeScript",
+      "Vite",
+      "Three.js",
+      "Zod",
+      "Playwright",
+      "Vitest",
+      "Vercel"
+    ]
+  },
+  {
     "id": "the-sunny-method",
     "title": "The Sunny Method",
     "excerpt": "A Queen Creek spa's Wix website and store rebuilt on Shopify, with Mangomint booking and chat built in, treatment pages, a migrated catalog, and local search content.",
@@ -24,21 +40,6 @@ export const latestProjects: LatestProject[] = [
       "Liquid",
       "JavaScript",
       "Mangomint",
-      "Search & Discovery"
-    ]
-  },
-  {
-    "id": "copper-state-apparel",
-    "title": "Copper State Apparel Co.",
-    "excerpt": "A Shopify storefront rebuilt for B2B branding, with custom Horizon sections, new navigation, collection filters, and local search content.",
-    "category": "E-commerce",
-    "publishDate": "2026-12-09",
-    "technologies": [
-      "Shopify",
-      "Horizon",
-      "Liquid",
-      "JavaScript",
-      "Shopify Forms",
       "Search & Discovery"
     ]
   }

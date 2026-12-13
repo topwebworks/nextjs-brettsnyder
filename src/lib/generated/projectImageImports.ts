@@ -50,6 +50,12 @@ import grokbotHero from '@/app/projects/content/grok-bot/grok-hero.png';
 import grokbotScreenshot1 from '@/app/projects/content/grok-bot/director-architecture.webp';
 import grokbotScreenshot2 from '@/app/projects/content/grok-bot/director-checkpoint.webp';
 import grokbotScreenshot3 from '@/app/projects/content/grok-bot/director-recovery.webp';
+import hyleformHero from '@/app/projects/content/hyleform/hyleform-hero.webp';
+import hyleformScreenshot1 from '@/app/projects/content/hyleform/hyleform-compare.webp';
+import hyleformScreenshot2 from '@/app/projects/content/hyleform/hyleform-depth.webp';
+import hyleformScreenshot3 from '@/app/projects/content/hyleform/hyleform-field.webp';
+import hyleformScreenshot4 from '@/app/projects/content/hyleform/hyleform-lens.webp';
+import hyleformScreenshot5 from '@/app/projects/content/hyleform/hyleform-publishing.webp';
 import masterblocksHero from '@/app/projects/content/master-blocks/masterblocks-hero.jpg';
 import masterblocksScreenshot1 from '@/app/projects/content/master-blocks/system-components.webp';
 import masterblocksScreenshot2 from '@/app/projects/content/master-blocks/system-handoff.webp';
@@ -159,6 +165,11 @@ export const projectImageImports: Record<string, ProjectImageImports> = {
     demo: null,
     screenshots: [grokbotScreenshot1, grokbotScreenshot2, grokbotScreenshot3]
   },
+  'hyleform': {
+    hero: hyleformHero,
+    demo: null,
+    screenshots: [hyleformScreenshot1, hyleformScreenshot2, hyleformScreenshot3, hyleformScreenshot4, hyleformScreenshot5]
+  },
   'master-blocks': {
     hero: masterblocksHero,
     demo: null,
@@ -262,6 +273,14 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
     'director-checkpoint.webp': grokbotScreenshot2,
     'director-recovery.webp': grokbotScreenshot3
   },
+  'hyleform': {
+    'hyleform-hero.webp': hyleformHero,
+    'hyleform-compare.webp': hyleformScreenshot1,
+    'hyleform-depth.webp': hyleformScreenshot2,
+    'hyleform-field.webp': hyleformScreenshot3,
+    'hyleform-lens.webp': hyleformScreenshot4,
+    'hyleform-publishing.webp': hyleformScreenshot5
+  },
   'master-blocks': {
     'masterblocks-hero.jpg': masterblocksHero,
     'system-components.webp': masterblocksScreenshot1,
@@ -360,7 +379,7 @@ export function getProjectImageByFilename(projectId: string, filename: string): 
 }
 
 // List of all available project IDs
-export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'email', 'grok-bot', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'the-sunny-method', 'topwebworks'];
+export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'email', 'grok-bot', 'hyleform', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'the-sunny-method', 'topwebworks'];
 
 // Note: Console logging removed to reduce build noise
 
@@ -410,6 +429,12 @@ export { grokbotHero };
 export { grokbotScreenshot1 };
 export { grokbotScreenshot2 };
 export { grokbotScreenshot3 };
+export { hyleformHero };
+export { hyleformScreenshot1 };
+export { hyleformScreenshot2 };
+export { hyleformScreenshot3 };
+export { hyleformScreenshot4 };
+export { hyleformScreenshot5 };
 export { masterblocksHero };
 export { masterblocksScreenshot1 };
 export { masterblocksScreenshot2 };

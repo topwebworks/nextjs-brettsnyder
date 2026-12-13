@@ -11,6 +11,7 @@ export const PROJECT_IDS: readonly string[] = [
   'cywire',
   'email',
   'grok-bot',
+  'hyleform',
   'master-blocks',
   'monarch-catalog',
   'personal-portfolio',
@@ -22,7 +23,7 @@ export const PROJECT_IDS: readonly string[] = [
 ] as const;
 
 // Project count for quick reference
-export const PROJECT_COUNT = 15;
+export const PROJECT_COUNT = 16;
 
 // Type for project ID validation
 export type ProjectId = typeof PROJECT_IDS[number];
