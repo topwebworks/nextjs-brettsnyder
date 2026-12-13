@@ -1,7 +1,7 @@
 ---
 title: "Hyleform"
 seoTitle: "Hyleform: Information That Behaves Like Matter"
-description: "A framework concept where information keeps its identity as you unfold it, compare it or change its form, shown with an interactive solar system."
+description: "A framework concept where information keeps its identity as you unfold it, compare it or change its form."
 contentTitle: "Information That Behaves Like Matter"
 achievementTitle: ""
 technologies:

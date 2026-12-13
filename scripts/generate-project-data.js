@@ -178,6 +178,10 @@ async function convertMarkdownToRichHTML(markdownContent, projectId, projectImag
     // marked wraps image-only lines in <p>, but images render as blocks, which can't sit inside <p>
     html = html.replace(/<p>((?:\s*<img[^>]*>\s*(?:<br\s*\/?>)?)+\s*)<\/p>/gi, '$1');
 
+    // Keep a paragraph's last two words together. text-wrap: pretty does this in Chrome and Safari; Firefox lacks it.
+    // The last word may sit in plain tags like <strong>; a word that starts inside a tag with attributes is left alone.
+    html = html.replace(/\s+((?:<[a-z]+>)*[^\s<>]+(?:<\/[a-z]+>)*[^\s<>]*)<\/p>/gi, '\u00A0$1</p>');
+
     // Process images: Convert to Next.js Image component strings
     html = processImagesInHTML(html, projectId, projectImages);
     

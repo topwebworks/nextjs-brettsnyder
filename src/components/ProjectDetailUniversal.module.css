@@ -90,6 +90,7 @@
   max-width: 650px;
   margin: 0 auto clamp(2rem, 4vw, 3rem) auto;
   font-weight: 400;
+  text-wrap: balance;
 }
 
 /* Hero Tech Stack Container */
@@ -111,7 +112,6 @@
   font-size: 0.9rem;
   font-weight: 500;
   color: var(--text-accent);
-  text-transform: capitalize;
   letter-spacing: 0.01em;
   transition: all 0.3s ease;
   white-space: nowrap;
