@@ -587,6 +587,7 @@
 }
 
 .skillCardTitle {
+  text-transform: none; /* names like Next.js show as written */
   font-size: 1.2rem;
   font-weight: 300;
   color: var(--text-primary);

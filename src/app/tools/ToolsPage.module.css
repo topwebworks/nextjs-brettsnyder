@@ -367,6 +367,7 @@
 
 /* Tool Card Title */
 .toolCardTitle {
+  text-transform: none; /* names like Next.js show as written */
   font-size: 1.25rem;
   font-weight: 500;
   color: var(--text-primary);

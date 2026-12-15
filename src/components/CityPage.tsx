@@ -27,8 +27,8 @@ export default function CityPage({ city }: { city: City }) {
     { label: 'WordPress sites managed', value: '13', icon: Code },
   ];
   const capabilities = [
-    { title: 'Website design with Next.js / React', text: content.frontend, icon: Code },
-    { title: 'Shopify web design / Liquid', text: content.shopify, icon: Layers },
+    { title: 'Website Design With Next.js / React', text: content.frontend, icon: Code },
+    { title: 'Shopify Web Design / Liquid', text: content.shopify, icon: Layers },
     { title: content.focus.title, text: content.focus.text, icon: Target },
   ];
   const schema = {

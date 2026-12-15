@@ -33,6 +33,7 @@ const IMAGE_EXTENSIONS = ['.jpg', '.jpeg', '.png', '.gif', '.webp', '.svg'];
 // Helper function to convert markdown content to JSON-escaped string
 function markdownToJsonString(markdown) {
   return markdown
+    .replace(/\r\n/g, '\n')   // Same JSON from Windows and Unix checkouts
     .replace(/\\/g, '\\\\')    // Escape backslashes first
     .replace(/"/g, '\\"')     // Escape quotes
     .replace(/\n/g, '\\n')    // Convert newlines to \\n
@@ -180,7 +181,8 @@ async function convertMarkdownToRichHTML(markdownContent, projectId, projectImag
 
     // Keep a paragraph's last two words together. text-wrap: pretty does this in Chrome and Safari; Firefox lacks it.
     // The last word may sit in plain tags like <strong>; a word that starts inside a tag with attributes is left alone.
-    html = html.replace(/\s+((?:<[a-z]+>)*[^\s<>]+(?:<\/[a-z]+>)*[^\s<>]*)<\/p>/gi, '\u00A0$1</p>');
+    // Paragraphs ending in inline code are skipped: a non-breaking space inside a command breaks it when pasted.
+    html = html.replace(/\s+((?:<[a-z]+>)*[^\s<>]+(?:<\/(?!code>)[a-z]+>)*[^\s<>]*)\s*<\/p>/gi, '\u00A0$1</p>');
 
     // Process images: Convert to Next.js Image component strings
     html = processImagesInHTML(html, projectId, projectImages);
