@@ -10,7 +10,7 @@ technologies:
 category: Prototype
 status: Prototype
 featured: false
-publishDate: '2026-09-14'
+publishDate: '2026-08-14'
 updatedDate: '2026-11-17'
 links:
   live: https://nextjs-nr-ops.vercel.app
