@@ -15,7 +15,7 @@ category: "E-commerce"
 status: "Production"
 featured: false
 designSystem: true
-publishDate: "2026-12-09"
+publishDate: "2026-11-09"
 updatedDate: "2026-12-09"
 links:
   live: "https://www.copperstateapparelco.com/"
