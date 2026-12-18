@@ -9,7 +9,7 @@ GitHub: https://github.com/topwebworks
 
 PROFESSIONAL SUMMARY
 
-Frontend developer and design engineer with 15+ years across enterprise marketing websites, e-commerce, and recent SaaS work. Builds token-based design systems with reusable components in HTML/CSS, Shopify/Liquid, and Next.js. At Imagine Learning, managed 13 WordPress sites, led two Shopify migrations, and cut landing-page production time by 40% across more than 50 pages. Recently launched CyWire and rebuilt TopWebWorks with Next.js, React, and TypeScript.
+Frontend developer and design engineer with 15+ years across enterprise marketing websites, e-commerce, and recent SaaS work. Builds token-based design systems with reusable components in HTML/CSS, Shopify/Liquid, and Next.js. At Imagine Learning, managed 13 WordPress sites, led two Shopify migrations, and cut landing-page production time by 40% across more than 50 pages. Recently launched the CyWire and PushPad SaaS platforms and rebuilt TopWebWorks with Next.js, React, and TypeScript.
 
 CORE COMPETENCIES
 
@@ -25,6 +25,7 @@ Cosaint, Inc. | Queen Creek, AZ | November 2025 - Present
 
 - Built and launched CyWire.com (https://cywire.com) in three months, taking a B2B AI platform from concept to production with Next.js, React, TypeScript, Tailwind CSS, Supabase, and Vercel. Delivered a visual builder, knowledge base, and team workspaces.
 - Designed CyWire's Master Prompt system using reusable JSON blueprints, defined variables, constraints, and output schemas to produce validated, machine-readable AI output across models.
+- Designed and launched PushPad.com (https://pushpad.com), a subscription learning platform for educators, with Next.js, React, TypeScript, Supabase, the Anthropic API, and Stripe Connect. Built AI lesson generation, interactive lesson pads, server-graded mastery checks, and a lesson marketplace.
 - Built three design systems for TopWebWorks (https://topwebworks.com): a Tailwind system for its Next.js marketing site and two reusable Next.js component systems for service and informational client sites, supporting fast custom prototypes.
 - Lead client website, Shopify store, and growth operations covering CRM lead capture, automated email follow-up, landing pages, SEO, analytics, and ongoing performance reporting.
 
