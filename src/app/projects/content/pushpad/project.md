@@ -13,10 +13,10 @@ technologies:
   - "Stripe Connect"
   - "Vercel"
 category: "SaaS"
-status: "Prototype"
+status: "Production"
 featured: false
 publishDate: "2026-09-21"
-updatedDate: "2026-11-17"
+updatedDate: "2026-12-17"
 links:
   live: "https://pushpad.com"
 keyAchievements: []
@@ -29,9 +29,9 @@ media:
 
 ## The Brief
 
-I'm building PushPad for educators who need to give a learner focused practice on something they haven't quite understood. It supplements the instruction they already use. An educator can create a lesson pad for one concept, assign it and use the learner's work to decide what comes next.
+I built PushPad for educators who need to give a learner focused practice on something they haven't quite understood. It supplements the instruction they already use. An educator can create a lesson pad for one concept, assign it and use the learner's work to decide what comes next.
 
-The marketing site is live; the product itself is still a working prototype.
+PushPad launched in December 2026. Educators subscribe to a monthly plan and can sell individual lesson pads to other educators through the marketplace.
 
 I own the product design and implementation, including the educator tools, learner experience, content generation, grading, assignments and marketplace.
 
@@ -92,7 +92,7 @@ An assignment gets its own learner-scoped copy. Editing the source later doesn't
 
 Educator material stays private unless an individual pad is explicitly published to the marketplace. A listing freezes that version; a purchase delivers a buyer-owned copy. Series labels show where pads belong in a sequence. The private learning path itself isn't sold or opened to the buyer.
 
-Stripe Connect handles the seller onboarding and payment integration. Learners receive content through their educator's assignments.
+Stripe handles educator subscriptions, and Stripe Connect handles seller onboarding and payouts. Learners receive content through their educator's assignments.
 
 ![PushPad marketplace filters and illustrated lesson pad cards, with source, published snapshot and buyer-owned copy explained](platform-publishing.webp)
 
@@ -100,6 +100,6 @@ Stripe Connect handles the seller onboarding and payment integration. Learners r
 
 Structured pad data feeds the editor, preview and learner sections. Activity registries connect that data to the right interaction. Generation, validation and rendering have to agree on the same contract, so editing an activity preserves the rules that make it playable.
 
-PushPad remains in active development, with billing and real-device checks still on the launch list. The screenshots show development accounts, and the recording uses the public preview. Displayed scores and counts aren't evidence of learning outcomes.
+The screenshots show development accounts, and the recording uses the public preview. Displayed scores and counts aren't evidence of learning outcomes.
 
 [Visit PushPad](https://pushpad.com) and choose “Try a Lesson Pad,” [read how PushPad works](https://pushpad.com/how-pushpad-works), or [download the platform notes PDF](/demo/pushpad/pushpad-platform-notes.pdf).
