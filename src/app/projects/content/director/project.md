@@ -25,7 +25,7 @@ keyAchievements: []
 media:
   items:
     - type: image
-      title: How the bots connect to Director
+      title: Three bots working from one shared archive
       src: director-hero.webp
 ---
 
@@ -60,6 +60,8 @@ Ten roles are defined. The two I've used most are Jordan and Leo, who do researc
 ## How the bots use it
 
 Director is a custom API. There's no app to open. The bots call it to get their instructions, pick up an assignment and save their work. I built it with Next.js and TypeScript, backed by Supabase and hosted on Vercel. QStash handles the schedules and follow-up checks.
+
+![How the bots connect to Director for instructions, assignments and saved work, whichever AI runs them](director-architecture.webp)
 
 Before a bot starts or resumes a task, Director asks it a few questions: where do your instructions come from, which business is this for, and what are you allowed to do? A wrong answer gets corrected before the bot can touch the work. Too many wrong answers and off to HR they go. Not really.
 

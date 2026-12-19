@@ -37,8 +37,9 @@ import cywireScreenshot3 from '@/app/projects/content/cywire/platform-feature.we
 import cywireScreenshot4 from '@/app/projects/content/cywire/platform-handoff.webp';
 import cywireScreenshot5 from '@/app/projects/content/cywire/platform-quality.webp';
 import directorHero from '@/app/projects/content/director/director-hero.webp';
-import directorScreenshot1 from '@/app/projects/content/director/director-checkpoint.webp';
-import directorScreenshot2 from '@/app/projects/content/director/director-recovery.webp';
+import directorScreenshot1 from '@/app/projects/content/director/director-architecture.webp';
+import directorScreenshot2 from '@/app/projects/content/director/director-checkpoint.webp';
+import directorScreenshot3 from '@/app/projects/content/director/director-recovery.webp';
 import emailHero from '@/app/projects/content/email/email-1.jpg';
 import emailScreenshot1 from '@/app/projects/content/email/email-2.jpg';
 import emailScreenshot2 from '@/app/projects/content/email/email-3.jpg';
@@ -157,7 +158,7 @@ export const projectImageImports: Record<string, ProjectImageImports> = {
   'director': {
     hero: directorHero,
     demo: null,
-    screenshots: [directorScreenshot1, directorScreenshot2]
+    screenshots: [directorScreenshot1, directorScreenshot2, directorScreenshot3]
   },
   'email': {
     hero: emailHero,
@@ -256,8 +257,9 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
   },
   'director': {
     'director-hero.webp': directorHero,
-    'director-checkpoint.webp': directorScreenshot1,
-    'director-recovery.webp': directorScreenshot2
+    'director-architecture.webp': directorScreenshot1,
+    'director-checkpoint.webp': directorScreenshot2,
+    'director-recovery.webp': directorScreenshot3
   },
   'email': {
     'email-1.jpg': emailHero,
@@ -416,6 +418,7 @@ export { cywireScreenshot5 };
 export { directorHero };
 export { directorScreenshot1 };
 export { directorScreenshot2 };
+export { directorScreenshot3 };
 export { emailHero };
 export { emailScreenshot1 };
 export { emailScreenshot2 };
