@@ -22,6 +22,10 @@ links:
 keyAchievements: []
 media:
   items:
+    - type: "video"
+      title: "How PushPad Works"
+      src: "https://www.youtube.com/watch?v=PRVQ_rXHaOw"
+      poster: "https://img.youtube.com/vi/PRVQ_rXHaOw/maxresdefault.jpg"
     - type: "image"
       title: "PushPad Homepage"
       src: "pushpad-hero.webp"
