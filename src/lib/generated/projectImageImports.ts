@@ -36,10 +36,6 @@ import cywireScreenshot2 from '@/app/projects/content/cywire/platform-catalog.we
 import cywireScreenshot3 from '@/app/projects/content/cywire/platform-feature.webp';
 import cywireScreenshot4 from '@/app/projects/content/cywire/platform-handoff.webp';
 import cywireScreenshot5 from '@/app/projects/content/cywire/platform-quality.webp';
-import directorHero from '@/app/projects/content/director/director-hero.webp';
-import directorScreenshot1 from '@/app/projects/content/director/director-architecture.webp';
-import directorScreenshot2 from '@/app/projects/content/director/director-checkpoint.webp';
-import directorScreenshot3 from '@/app/projects/content/director/director-recovery.webp';
 import emailHero from '@/app/projects/content/email/email-1.jpg';
 import emailScreenshot1 from '@/app/projects/content/email/email-2.jpg';
 import emailScreenshot2 from '@/app/projects/content/email/email-3.jpg';
@@ -50,6 +46,10 @@ import emailScreenshot6 from '@/app/projects/content/email/system-fluid.webp';
 import emailScreenshot7 from '@/app/projects/content/email/system-handoff.webp';
 import emailScreenshot8 from '@/app/projects/content/email/system-modules.webp';
 import emailScreenshot9 from '@/app/projects/content/email/system-tokens.webp';
+import grokbotHero from '@/app/projects/content/grok-bot/grok-hero.png';
+import grokbotScreenshot1 from '@/app/projects/content/grok-bot/director-architecture.webp';
+import grokbotScreenshot2 from '@/app/projects/content/grok-bot/director-checkpoint.webp';
+import grokbotScreenshot3 from '@/app/projects/content/grok-bot/director-recovery.webp';
 import hyleformHero from '@/app/projects/content/hyleform/hyleform-hero.webp';
 import hyleformScreenshot1 from '@/app/projects/content/hyleform/hyleform-compare.webp';
 import hyleformScreenshot2 from '@/app/projects/content/hyleform/hyleform-depth.webp';
@@ -155,15 +155,15 @@ export const projectImageImports: Record<string, ProjectImageImports> = {
     demo: null,
     screenshots: [cywireScreenshot1, cywireScreenshot2, cywireScreenshot3, cywireScreenshot4, cywireScreenshot5]
   },
-  'director': {
-    hero: directorHero,
-    demo: null,
-    screenshots: [directorScreenshot1, directorScreenshot2, directorScreenshot3]
-  },
   'email': {
     hero: emailHero,
     demo: null,
     screenshots: [emailScreenshot1, emailScreenshot2, emailScreenshot3, emailScreenshot4, emailScreenshot5, emailScreenshot6, emailScreenshot7, emailScreenshot8, emailScreenshot9]
+  },
+  'grok-bot': {
+    hero: grokbotHero,
+    demo: null,
+    screenshots: [grokbotScreenshot1, grokbotScreenshot2, grokbotScreenshot3]
   },
   'hyleform': {
     hero: hyleformHero,
@@ -255,12 +255,6 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
     'platform-handoff.webp': cywireScreenshot4,
     'platform-quality.webp': cywireScreenshot5
   },
-  'director': {
-    'director-hero.webp': directorHero,
-    'director-architecture.webp': directorScreenshot1,
-    'director-checkpoint.webp': directorScreenshot2,
-    'director-recovery.webp': directorScreenshot3
-  },
   'email': {
     'email-1.jpg': emailHero,
     'email-2.jpg': emailScreenshot1,
@@ -272,6 +266,12 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
     'system-handoff.webp': emailScreenshot7,
     'system-modules.webp': emailScreenshot8,
     'system-tokens.webp': emailScreenshot9
+  },
+  'grok-bot': {
+    'grok-hero.png': grokbotHero,
+    'director-architecture.webp': grokbotScreenshot1,
+    'director-checkpoint.webp': grokbotScreenshot2,
+    'director-recovery.webp': grokbotScreenshot3
   },
   'hyleform': {
     'hyleform-hero.webp': hyleformHero,
@@ -379,7 +379,7 @@ export function getProjectImageByFilename(projectId: string, filename: string): 
 }
 
 // List of all available project IDs
-export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'director', 'email', 'hyleform', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'the-sunny-method', 'topwebworks'];
+export const availableProjects = ['amw-hardscape', 'analytics-workbench', 'brightpath-ops', 'copper-state-apparel', 'cywire', 'email', 'grok-bot', 'hyleform', 'master-blocks', 'monarch-catalog', 'personal-portfolio', 'print', 'pushpad', 'shopify-migrations', 'the-sunny-method', 'topwebworks'];
 
 // Note: Console logging removed to reduce build noise
 
@@ -415,10 +415,6 @@ export { cywireScreenshot2 };
 export { cywireScreenshot3 };
 export { cywireScreenshot4 };
 export { cywireScreenshot5 };
-export { directorHero };
-export { directorScreenshot1 };
-export { directorScreenshot2 };
-export { directorScreenshot3 };
 export { emailHero };
 export { emailScreenshot1 };
 export { emailScreenshot2 };
@@ -429,6 +425,10 @@ export { emailScreenshot6 };
 export { emailScreenshot7 };
 export { emailScreenshot8 };
 export { emailScreenshot9 };
+export { grokbotHero };
+export { grokbotScreenshot1 };
+export { grokbotScreenshot2 };
+export { grokbotScreenshot3 };
 export { hyleformHero };
 export { hyleformScreenshot1 };
 export { hyleformScreenshot2 };

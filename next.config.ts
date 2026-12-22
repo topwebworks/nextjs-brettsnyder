@@ -58,11 +58,6 @@ const nextConfig: NextConfig = {
         destination: '/blog/shopify-tips',
         permanent: true,
       },
-      {
-        source: '/projects/grok-bot',
-        destination: '/projects/director',
-        permanent: true,
-      },
       // Old resume filenames still linked externally
       {
         source: '/:file(Brett_Snyder_resume\\.pdf|my_resume\\.docx)',
