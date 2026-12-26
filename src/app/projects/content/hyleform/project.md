@@ -29,46 +29,48 @@ media:
 
 ## The Brief
 
-Around 2000 I published a website shaped like a tablet. It used HTML frames, so the shell stayed put while the content inside it changed. Hyleform is an experiment that tests the same idea in today's browsers. You pick a subject, read as much of it as you like, compare it with another one and go back, all on one screen.
+Around 2000 I published a website shaped like a tablet. It used HTML frames, so the shell stayed put while the content inside it changed. Hyleform is an experiment with the same idea in today's browsers. You pick a subject, read more of it, compare it with another one and go back, all on one screen.
 
-The demo covers the solar system, which suits this kind of reading. Most people already know the planets, there's plenty to compare, and NASA publishes the numbers. I set the concept, the rules and the direction, and used AI coding tools to help build it.
+The demo uses the solar system, with data from NASA. The engine is written in TypeScript with no UI framework. I set the concept, the rules and the direction, and used AI coding tools to help build it.
 
-## Getting the Planets to Move
+## The Solar System
 
-The demo opens on a 3D solar system that you can drag. Pull one planet along its orbit and time goes with it, so the others move too, each at the right speed compared with the rest.
+The demo opens on a 3D solar system built with Three.js. Drag a planet along its orbit and the others move with it, each at its own speed. Neptune takes about 164 years to go around the Sun and Mercury takes 88 days, so a quarter turn of Neptune sends Mercury around about 170 times. At that speed Mercury is drawn as a streak.
 
-Those speeds are a long way apart. Neptune takes about 164 years to go around the Sun, and Mercury takes 88 days. Drag Neptune a quarter of the way around and Mercury has to make about 170 trips in the same few seconds. You can't follow a ball moving that fast, so the demo draws it as a streak along its orbit.
+This view isn't to scale. Neptune is about 30 times farther from the Sun than Earth is, so I put the orbits on a log scale and enlarged the planets to fit everything on one screen. Each planet also has its own 3D view, where it sits beside another body at the same scale.
 
-Distance caused a similar problem. Neptune is about 30 times as far from the Sun as Earth is, so at true scale the inner planets crowd into the middle where you can't grab them. I pulled the orbits closer together and made the planets bigger, and a note on the page says so. For the real proportions, you can open any planet in its own 3D view with a second body beside it at the same scale. Earth looks tiny next to Saturn.
+Three.js loads after the page does, and the scene stops drawing when nothing is moving.
 
 ![Saturn and its rings in 3D, with Earth beside it at the same scale](hyleform-3d.webp)
 
-## Keeping Track of the Facts
+## Reading and Comparing
 
-Click Mars and it moves to the center, with its moons and the Sun close by. You can read a short summary or keep opening it until you reach the sources.
+Click Mars and it moves to the center, with its moons and the Sun close by. More opens the full text, the facts and the sources.
 
 ![Mars as the main subject in the Hyleform demo, with Earth pinned and related subjects around it](hyleform-field.webp)
 
-Drop Earth onto Mars and the two line up in a table, with a numbered source beside each value. If there's no published number, the table shows a dash.
+Drag Earth onto Mars to compare them. The table lines up the same facts for both planets and numbers the source for each value. If a value is missing, the cell shows a dash.
 
 ![Mars and Earth compared side by side, with a numbered source beside each value](hyleform-compare.webp)
 
-Some numbers need more than a source. The Sun turns at different speeds at different latitudes, so its rotation period has to say which latitude it's for. Details like that are easy to lose when content gets split up and rearranged, so I made it a rule that a subject keeps its name, its meaning and its sources whatever you do to it. One of the tests checks that rule by running 300 sessions of 60 random actions.
+All of the content lives in one JSON file. Zod validates it during the build, and a fact without a source fails the build. The data is frozen once it loads, so nothing a visitor does can change it.
 
-## Pages, Phones and AI Agents
+## One Set of Actions
 
-Interactive sites can be hard for search engines to read, so each subject is an ordinary web page first. It has its own address, and the text and sources are there before any script runs. The interactive parts load on top of that, so you can still read everything with JavaScript turned off.
+Clicks, taps, keys, voice commands and links all turn into the same few actions, such as focus, expand, compare and undo. One function takes the current state and an action and returns the next state. It never touches the DOM, so the tests can run it without a browser. An AI agent sends the same actions and goes through the same validation.
 
-The controls share a common base too. Mouse, touch, keyboard, voice and AI agents all use one short list of actions, and every action gets the same check before it runs. The phone version uses the same list. It's laid out as a single column, and you can do everything there that you can on a desktop.
+On a phone, the same state is laid out as a single column with all of the actions still there.
 
 ![Two phone views of the demo: Mars with its actions, then related subjects with the Moon listed under Earth](hyleform-lens.webp)
 
-## What the Experiment Showed
+## Static Pages
 
-One small engine can run all of this. It works from twelve rules borrowed loosely from physics, such as gravity, orbit and memory. Gravity brings related subjects closer, and memory keeps the ones you've pinned. Visitors only see plain controls like More, Compare and Back.
+The build also writes each subject out as a static HTML page with its own URL, text, facts and sources. Search engines can read it, and it works with JavaScript turned off. When the script loads, the page becomes interactive.
 
-The depth comes from the writing. A subject can have up to five levels of detail, and every fact needs a source. Mars and Earth use all five in the demo, and the other subjects use two or three. That's the main thing to plan for on a site like this.
+## Testing and Results
 
-It's a strong fit when someone needs to understand or choose between a small group of related things, such as roofing materials, heating systems, lessons or museum collections. The Hyleform site has [a longer list](https://www.hyleform.com/framework.html#uses). For booking, checkout or a landing page, a standard page is the better choice.
+Vitest covers the engine. One test runs 300 sessions of 60 random actions, checks the state after each one and confirms that every action the page offers still works. Playwright runs the whole site in Chromium, Firefox and WebKit. Everything passes.
 
-The [finished demo is live](https://www.hyleform.com) and passes its tests in Chromium, Firefox and WebKit. It uses sample content, and voice and AI commands were tested with simulated input.
+The layout works best for a small set of related things that people want to compare, such as roofing materials, heating systems or a museum collection. There are [more examples on the site](https://www.hyleform.com/framework.html#uses). It isn't meant for booking, checkout or landing pages.
+
+The written text is sample content, and voice and agent commands were tested with simulated input. You can try it at [hyleform.com](https://www.hyleform.com).
