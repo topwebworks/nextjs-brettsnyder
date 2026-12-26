@@ -51,11 +51,12 @@ import grokbotScreenshot1 from '@/app/projects/content/grok-bot/director-archite
 import grokbotScreenshot2 from '@/app/projects/content/grok-bot/director-checkpoint.webp';
 import grokbotScreenshot3 from '@/app/projects/content/grok-bot/director-recovery.webp';
 import hyleformHero from '@/app/projects/content/hyleform/hyleform-hero.webp';
-import hyleformScreenshot1 from '@/app/projects/content/hyleform/hyleform-compare.webp';
-import hyleformScreenshot2 from '@/app/projects/content/hyleform/hyleform-depth.webp';
-import hyleformScreenshot3 from '@/app/projects/content/hyleform/hyleform-field.webp';
-import hyleformScreenshot4 from '@/app/projects/content/hyleform/hyleform-lens.webp';
-import hyleformScreenshot5 from '@/app/projects/content/hyleform/hyleform-publishing.webp';
+import hyleformScreenshot1 from '@/app/projects/content/hyleform/hyleform-3d.webp';
+import hyleformScreenshot2 from '@/app/projects/content/hyleform/hyleform-compare.webp';
+import hyleformScreenshot3 from '@/app/projects/content/hyleform/hyleform-depth.webp';
+import hyleformScreenshot4 from '@/app/projects/content/hyleform/hyleform-field.webp';
+import hyleformScreenshot5 from '@/app/projects/content/hyleform/hyleform-lens.webp';
+import hyleformScreenshot6 from '@/app/projects/content/hyleform/hyleform-publishing.webp';
 import masterblocksHero from '@/app/projects/content/master-blocks/masterblocks-hero.jpg';
 import masterblocksScreenshot1 from '@/app/projects/content/master-blocks/system-components.webp';
 import masterblocksScreenshot2 from '@/app/projects/content/master-blocks/system-handoff.webp';
@@ -168,7 +169,7 @@ export const projectImageImports: Record<string, ProjectImageImports> = {
   'hyleform': {
     hero: hyleformHero,
     demo: null,
-    screenshots: [hyleformScreenshot1, hyleformScreenshot2, hyleformScreenshot3, hyleformScreenshot4, hyleformScreenshot5]
+    screenshots: [hyleformScreenshot1, hyleformScreenshot2, hyleformScreenshot3, hyleformScreenshot4, hyleformScreenshot5, hyleformScreenshot6]
   },
   'master-blocks': {
     hero: masterblocksHero,
@@ -275,11 +276,12 @@ export const projectImagesByFilename: Record<string, Record<string, StaticImageD
   },
   'hyleform': {
     'hyleform-hero.webp': hyleformHero,
-    'hyleform-compare.webp': hyleformScreenshot1,
-    'hyleform-depth.webp': hyleformScreenshot2,
-    'hyleform-field.webp': hyleformScreenshot3,
-    'hyleform-lens.webp': hyleformScreenshot4,
-    'hyleform-publishing.webp': hyleformScreenshot5
+    'hyleform-3d.webp': hyleformScreenshot1,
+    'hyleform-compare.webp': hyleformScreenshot2,
+    'hyleform-depth.webp': hyleformScreenshot3,
+    'hyleform-field.webp': hyleformScreenshot4,
+    'hyleform-lens.webp': hyleformScreenshot5,
+    'hyleform-publishing.webp': hyleformScreenshot6
   },
   'master-blocks': {
     'masterblocks-hero.jpg': masterblocksHero,
@@ -435,6 +437,7 @@ export { hyleformScreenshot2 };
 export { hyleformScreenshot3 };
 export { hyleformScreenshot4 };
 export { hyleformScreenshot5 };
+export { hyleformScreenshot6 };
 export { masterblocksHero };
 export { masterblocksScreenshot1 };
 export { masterblocksScreenshot2 };
