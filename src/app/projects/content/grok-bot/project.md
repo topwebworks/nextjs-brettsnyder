@@ -121,5 +121,3 @@ I used Grok Bot through a Cursor plan for almost three months. For my work, it d
 Cost was the other reason. Cursor charged API rates for models from other companies, such as Claude and GPT, so long sessions added up quickly. API pricing belongs in the AI apps I build, where each call serves a user. It doesn't belong in the tools I build them with. There, a flat monthly subscription gets me more work for the money, and I know the price up front.
 
 So I retired Director. I'd still use its main ideas with any AI: save progress in small steps, keep the rules in one place, and check what already happened before trying again.
-
-Vector diagrams: [architecture](/demo/director/director-architecture.svg), [checkpoint example](/demo/director/director-checkpoint.svg), and [recovery flow](/demo/director/director-recovery.svg).
