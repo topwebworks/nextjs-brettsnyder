@@ -15,7 +15,7 @@ export const latestProjects: LatestProject[] = [
   {
     "id": "hyleform",
     "title": "Hyleform",
-    "excerpt": "A framework concept where information keeps its identity as you unfold it, compare it or change its form.",
+    "excerpt": "A completed experiment that tested four ideas about how information could work on the web, and what each one showed.",
     "category": "Prototype",
     "publishDate": "2026-12-12",
     "technologies": [
