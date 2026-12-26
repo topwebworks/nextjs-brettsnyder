@@ -29,7 +29,7 @@ media:
 
 ## The Brief
 
-Around 2000 I published a website shaped like a tablet. It used HTML frames, so the shell stayed put while the content inside it changed. Hyleform is an experiment with the same idea in today's browsers. You pick a subject, read more of it, compare it with another one and go back, all on one screen.
+Hyleform is an experiment in browsing on one screen. You pick a subject, read more of it, compare it with another one and go back, without loading a new page each time.
 
 The demo uses the solar system, with data from NASA. The engine is written in TypeScript with no UI framework. I set the concept, the rules and the direction, and used AI coding tools to help build it.
 
