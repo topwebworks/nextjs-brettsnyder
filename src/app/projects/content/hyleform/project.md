@@ -29,9 +29,9 @@ media:
 
 ## The Brief
 
-Around 2000 I published a website shaped like a tablet. It used HTML frames, so the shell stayed put while the content inside it changed. Hyleform is a newer take on that idea. You pick a subject, read as much of it as you like, compare it with another one and go back, all on one screen.
+Around 2000 I published a website shaped like a tablet. It used HTML frames, so the shell stayed put while the content inside it changed. Hyleform is an experiment that tests the same idea in today's browsers. You pick a subject, read as much of it as you like, compare it with another one and go back, all on one screen.
 
-The demo covers the solar system, which suits this kind of reading. Most people already know the planets, there's plenty to compare, and NASA publishes the numbers. The concept and the rules are mine, and I used AI coding tools to help build it.
+The demo covers the solar system, which suits this kind of reading. Most people already know the planets, there's plenty to compare, and NASA publishes the numbers. I set the concept, the rules and the direction, and used AI coding tools to help build it.
 
 ## Getting the Planets to Move
 
@@ -63,12 +63,12 @@ The controls share a common base too. Mouse, touch, keyboard, voice and AI agent
 
 ![Two phone views of the demo: Mars with its actions, then related subjects with the Moon listed under Earth](hyleform-lens.webp)
 
-## What I Learned
+## What the Experiment Showed
 
-I started with twelve rules borrowed loosely from physics, such as gravity, orbit and memory. They helped me design it, but visitors don't need to know them. One of the internal words, "essence," did reach the screen early on as the name for the shortest version of a subject. It's called a summary now.
+One small engine can run all of this. It works from twelve rules borrowed loosely from physics, such as gravity, orbit and memory. Gravity brings related subjects closer, and memory keeps the ones you've pinned. Visitors only see plain controls like More, Compare and Back.
 
-I also learned how much writing this approach asks for. A subject can have up to five levels of detail, and every fact needs a source. In the demo, only Mars and Earth have all five.
+The depth comes from the writing. A subject can have up to five levels of detail, and every fact needs a source. Mars and Earth use all five in the demo, and the other subjects use two or three. That's the main thing to plan for on a site like this.
 
-That amount of work makes sense for some sites more than others. I had hoped for something general enough to build any website, and what I ended up with is good at one kind, where someone needs to understand or choose between a small group of related things. Roofing materials, heating systems, lessons and museum collections all fit, and the Hyleform site has [a longer list](https://www.hyleform.com/framework.html#uses). I'd use something else for booking, checkout or a landing page. I worked that out by listing real uses after the engine was built, and next time I'd write the list first.
+It's a strong fit when someone needs to understand or choose between a small group of related things, such as roofing materials, heating systems, lessons or museum collections. The Hyleform site has [a longer list](https://www.hyleform.com/framework.html#uses). For booking, checkout or a landing page, a standard page is the better choice.
 
-The [demo is live](https://www.hyleform.com) and passes its tests in Chromium, Firefox and WebKit. It runs on sample content, and voice and AI commands have only been tested with simulated input. I haven't tried it with real users yet.
+The [finished demo is live](https://www.hyleform.com) and passes its tests in Chromium, Firefox and WebKit. It uses sample content, and voice and AI commands were tested with simulated input.
