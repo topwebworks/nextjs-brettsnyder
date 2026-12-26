@@ -23,7 +23,7 @@ keyAchievements: []
 media:
   items:
     - type: "image"
-      title: "Hyleform Solar System Field"
+      title: "Hyleform 3D Solar System"
       src: "hyleform-hero.webp"
 ---
 
@@ -33,13 +33,15 @@ Learning about something online usually means going from page to page. What if y
 
 I've been curious about this since around 2000, when I published a website shaped like a tablet, with a frame that stayed put while the content inside it changed. Hyleform was my chance to test the idea properly with what browsers can do now.
 
-I built a working engine and a solar system demo where you can drag one planet onto another to compare them, or turn one around in 3D. I used it to test four ideas. Here's what I tried and what I found.
+I built a working engine and a solar system demo. You can drag a planet along its orbit to move time, turn one around in 3D, or drop one onto another to compare them. I used it to test four ideas. Here's what I tried and what I found.
 
 ## Can You Explore a Subject Without Losing Track?
 
-In the demo, choose Mars and it becomes the main subject, with related subjects listed around it. You can read a single sentence or keep going all the way down to the sources. Drop Earth onto Mars and their facts line up side by side.
+The demo opens on a 3D solar system. Drag any planet along its orbit and time moves with it, so the other planets move too, each at the right speed compared with the rest. Take Neptune a short way and years go by, while Mercury circles the Sun dozens of times. Open a planet, come back, and the system is just as you left it.
 
-The Sun, the planets and the Moon also open in 3D. Drag to turn one, with a second body beside it at the same scale, so you can see how small Earth is next to Saturn. The surfaces are illustrations, but the sizes, the tilts and Saturn's main rings all come from cited NASA figures.
+Choose Mars and it becomes the main subject, with related subjects listed around it. You can read a single sentence or keep going all the way down to the sources. Drop Earth onto Mars and their facts line up side by side.
+
+The Sun, the planets and the Moon also open in 3D on their own. Drag to turn one, with a second body beside it at the same scale, so you can see how small Earth is next to Saturn. The surfaces are illustrations, but the sizes, the tilts, the orbit speeds and Saturn's main rings all come from cited NASA figures. The full solar system isn't to scale, because it has to fit on one screen, and the page says so.
 
 **The result:** Yes. However you open, split or compare a subject, it keeps its name, its meaning and its sources. An automated test confirms that across 300 random sessions of 60 actions each.
 
