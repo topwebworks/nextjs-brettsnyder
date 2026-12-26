@@ -27,7 +27,7 @@ media:
       src: grok-hero.png
 ---
 
-*Director is retired. After almost three months on Grok Bot, I moved to ChatGPT's Dot, which has been more seamless and stable for my work. Here's how Director worked and why I built it.*
+*Director is retired, and it did its job: when a bot was reset, its instructions and saved work were still there. I've since moved to ChatGPT's Dot, which has been more seamless and stable for my work. Here's how Director worked and what it proved.*
 
 I dove into Grok Bot and felt like I'd stumbled into Willy Wonka's factory. There was so much to try. I carefully worked through the guidelines for several bots, tested each role, and arranged their schedules around my day. The results were better than I expected.
 
@@ -102,18 +102,24 @@ The task's permissions and review points remain in place during recovery. Materi
 
 Director handles routine checks in code, leaving the bots to evaluate prospects and draft useful replies. When Leo saves research, Nina can use it for a follow-up without repeating the search. I can review their work from the same record. Director also sends email itself through the Gmail API rather than the Grok Bot mail connector, so links arrive exactly as written.
 
-## Back to that morning
+## What Director proved
 
-That morning changed what I test: can interrupted work resume from saved progress, follow current rules and account for uncertain actions? Local tests cover lost sessions, repeated deliveries and checkpoints. I retired Director before fully testing recovery in the worker environment.
+That first reset cost me the whole setup. Here's where Director made the difference:
 
-## Why I retired it
+- **Saved work survived.** When I reset the bots on purpose, their own memory was gone. Their instructions, records and progress in Director were still there.
+- **Resets no longer went unnoticed.** Grok Bot sent me no reset notice, but Director caught a real one at about 5 a.m. from the changed boot ID.
+- **Interrupted work could pick up where it stopped.** In a simulated crash, four busy bots lost their computer at once. Each continued from its last checkpoint without repeating saved work.
+- **I could see what really got done.** One day it looked like the scheduled runs had done nothing. Director's records showed the finished work, so I had it send a summary of each run to my phone.
+- **The work wasn't tied to one AI.** I moved one bot from Grok to Claude with the same role, rules and saved records, and it completed its first full assignment there.
+
+## Why I moved on
+
+Director did what I built it to do. Then the tools around it got better.
 
 I used Grok Bot through a Cursor plan for almost three months. For my work, it didn't measure up to Codex and Claude, and it wasn't as stable as ChatGPT's Dot. With Dot, I no longer needed a separate system to keep everything on track.
 
 Cost was the other reason. Cursor charged API rates for models from other companies, such as Claude and GPT, so long sessions added up quickly. API pricing belongs in the AI apps I build, where each call serves a user. It doesn't belong in the tools I build them with. There, a flat monthly subscription gets me more work for the money, and I know the price up front.
 
 So I retired Director. I'd still use its main ideas with any AI: save progress in small steps, keep the rules in one place, and check what already happened before trying again.
-
-My next bot should manage my kids' birthdays. That one's for Dot.
 
 Vector diagrams: [architecture](/demo/director/director-architecture.svg), [checkpoint example](/demo/director/director-checkpoint.svg), and [recovery flow](/demo/director/director-recovery.svg).
