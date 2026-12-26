@@ -1,7 +1,7 @@
 ---
 title: "Director"
 seoTitle: "Director: AI Chat Workflows and Saved Context"
-description: "Director keeps Grok Bot instructions, research and saved progress available across sessions and resets."
+description: "Director kept Grok Bot instructions, research and saved progress available across sessions and resets."
 contentTitle: "Director: Building Bots in a World of Resets"
 achievementTitle: "Durable Work & Recovery"
 technologies:
@@ -12,10 +12,10 @@ technologies:
   - "QStash"
   - "Vercel"
 category: "AI Automation"
-status: "Production"
+status: "Retired"
 featured: false
 publishDate: "2026-10-11"
-updatedDate: "2026-12-21"
+updatedDate: "2026-12-26"
 links: {}
 
 keyAchievements: []
@@ -26,6 +26,8 @@ media:
       title: Grok Bot chat with the connected workers
       src: grok-hero.png
 ---
+
+*Director is retired. After almost three months on Grok Bot, I moved to ChatGPT's Dot, which has been more seamless and stable for my work. Here's how Director worked and why I built it.*
 
 I dove into Grok Bot and felt like I'd stumbled into Willy Wonka's factory. There was so much to try. I carefully worked through the guidelines for several bots, tested each role, and arranged their schedules around my day. The results were better than I expected.
 
@@ -102,8 +104,16 @@ Director handles routine checks in code, leaving the bots to evaluate prospects 
 
 ## Back to that morning
 
-That morning changed what I test: can interrupted work resume from saved progress, follow current rules and account for uncertain actions? Local tests cover lost sessions, repeated deliveries and checkpoints. The full recovery path still needs validation in the worker environment and its external services.
+That morning changed what I test: can interrupted work resume from saved progress, follow current rules and account for uncertain actions? Local tests cover lost sessions, repeated deliveries and checkpoints. I retired Director before fully testing recovery in the worker environment.
 
-I can still have a good conversation, explore ideas and ask the team to get things done. Pronto! The saved work sits behind the Grok Bot chat interface, ready for the next session. I should add a bot to manage my kids' birthdays.
+## Why I retired it
+
+I used Grok Bot through a Cursor plan for almost three months. For my work, it didn't measure up to Codex and Claude, and it wasn't as stable as ChatGPT's Dot. With Dot, I no longer needed a separate system to keep everything on track.
+
+Cost was the other reason. Cursor charged API rates for models from other companies, such as Claude and GPT, so long sessions added up quickly. API pricing belongs in the AI apps I build, where each call serves a user. It doesn't belong in the tools I build them with. There, a flat monthly subscription gets me more work for the money, and I know the price up front.
+
+So I retired Director. I'd still use its main ideas with any AI: save progress in small steps, keep the rules in one place, and check what already happened before trying again.
+
+My next bot should manage my kids' birthdays. That one's for Dot.
 
 Vector diagrams: [architecture](/demo/director/director-architecture.svg), [checkpoint example](/demo/director/director-checkpoint.svg), and [recovery flow](/demo/director/director-recovery.svg).
