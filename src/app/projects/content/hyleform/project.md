@@ -16,7 +16,7 @@ category: "Prototype"
 status: "Completed"
 featured: false
 publishDate: "2026-12-12"
-updatedDate: "2026-12-26"
+updatedDate: "2026-12-27"
 links:
   live: "https://www.hyleform.com"
 keyAchievements: []
@@ -47,13 +47,19 @@ Three.js loads after the page does, and the scene stops drawing when nothing is 
 
 Click Mars and it moves to the center, with its moons and the Sun close by. More opens the full text, the facts and the sources.
 
-![Mars as the main subject in the Hyleform demo, with Earth pinned and related subjects around it](hyleform-field.webp)
+![Mars as the main subject in the Hyleform demo, with its moons, the Sun and other planets around it](hyleform-field.webp)
 
 Drag Earth onto Mars to compare them. The table lines up the same facts for both planets and numbers the source for each value. If a value is missing, the cell shows a dash.
 
-![Mars and Earth compared side by side, with a numbered source beside each value](hyleform-compare.webp)
+![Mars and Earth drawn to the same scale, above a table with a numbered source beside each value](hyleform-compare.webp)
 
 All of the content lives in one JSON file. Zod validates it during the build, and a fact without a source fails the build. The data is frozen once it loads, so nothing a visitor does can change it.
+
+## A Teaching Tool
+
+I built the demo out so students can use it. It covers the Sun, the eight planets, two dwarf planets and ten moons, and any two can be compared. There are 262 short questions and answers, NASA videos and 214 listed sources.
+
+The build also writes 38 comparison pages for pairs people search for, such as Mars and Earth. The questions are marked up so search engines and AI assistants can read them.
 
 ## One Set of Actions
 
@@ -73,4 +79,4 @@ Vitest covers the engine. One test runs 300 sessions of 60 random actions, check
 
 The layout works best for a small set of related things that people want to compare, such as roofing materials, heating systems or a museum collection. There are [more examples on the site](https://www.hyleform.com/framework.html#uses). It isn't meant for booking, checkout or landing pages.
 
-The written text is sample content, and voice and agent commands were tested with simulated input. You can try it at [hyleform.com](https://www.hyleform.com).
+Voice and agent commands were tested with simulated input, and no students have tested the site yet. You can try it at [hyleform.com](https://www.hyleform.com).
