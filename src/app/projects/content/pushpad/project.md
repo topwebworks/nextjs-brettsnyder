@@ -24,8 +24,8 @@ media:
   items:
     - type: "video"
       title: "How PushPad Works"
-      src: "https://www.youtube.com/watch?v=PRVQ_rXHaOw"
-      poster: "https://img.youtube.com/vi/PRVQ_rXHaOw/maxresdefault.jpg"
+      src: "https://www.youtube.com/watch?v=q8eq7z8ccXA"
+      poster: "https://img.youtube.com/vi/q8eq7z8ccXA/maxresdefault.jpg"
 ---
 
 ## The Brief
